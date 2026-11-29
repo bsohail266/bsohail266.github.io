@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Gordon Murray Automotive Teases Structural Platform and Lightweight Architecture for New Supercar",
-      "url": "https://www.motor1.com/news/816978/gordon-murray-next-gma-car/",
-      "summary": "Gordon Murray confirms the development of an entirely fresh GMA vehicle platform focusing on advanced lightweight structural design. The new architecture prioritizes mechanical efficiency and dynamic chassis behavior over headline power outputs.",
-      "image_url": "https://cdn.motor1.com/images/mgl/0egeNV/s3/gordon-murray-automotive-t.50s-niki-lauda-final-testing.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "TVR Partners with Lotus Engineering for Tubular Steel and Composite Chassis Production",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/exclusive-tvr-rebirth-back-new-owner-prepares-build-griffith-lotus-factory",
-      "summary": "The revived TVR Griffith sports car is set to enter production at the Lotus facility utilizing specialized lightweight manufacturing techniques. The manufacturing partnership leverages advanced bonding and composite body-in-white assembly methods.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/tvr_hethel_nov_27th.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Ford Performance Unveils GT41 Le Mans Hypercar High-Downforce Carbon Composite Aerostructure",
-      "url": "https://www.caranddriver.com/news/a74523024/ford-gt41-le-mans-hypercar-revealed/",
-      "summary": "Ford's new GT41 racing prototype features an extensive carbon-fiber monocoque designed to withstand extreme aerodynamic loads and torsional stress. The competition chassis incorporates advanced crash-management structures optimized for endurance racing safety.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/fc8eb32d-a1a4-48e1-b7a7-cbcfff3f585a.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Volvo Integrates Advanced Body Shop Automation and Robotic Fixture Placement in Ghent",
-      "url": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
-      "summary": "Volvo is deploying Hexagon AEON humanoid robots into its Ghent plant body shop to optimize structural component handling and fixture verification. This advanced manufacturing automation initiative aims to improve dimensional accuracy in BIW assembly lines.",
-      "image_url": "https://cdn.motor1.com/images/mgl/2N91gp/s3/hexagon-robotics-aeon-robot-in-training-at-volvo-cars-ghent.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Porsche Patents Adaptive Shapeshifting Steering Wheel Assembly with Dynamic Structural Grips",
+      "title": "Hydraulic-Actuated Shapeshifting Steering Wheel Architecture Patent",
       "url": "https://www.motor1.com/news/817004/porsche-shapeshifting-sport-steering-wheel/",
-      "summary": "Porsche has patented an innovative steering wheel architecture utilizing hydraulic actuation to alter cross-sectional grip profiles dynamically. The design maintains driver ergonomics and structural rigidity under high lateral acceleration loads.",
+      "summary": "Patent filings reveal an innovative structural steering wheel layout utilizing internal hydraulic grip zones and extending composite paddles. This mechanism dynamically alters the wheel's geometry to enhance driver control forces without compromising structural integrity.",
       "image_url": "https://cdn.motor1.com/images/mgl/7Z1Aqo/s3/porsche-taycan-gts-e-shift-paddles-and-e-shift-mode-switch-2026.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Thermal Management Architecture Redesign for 800V Silicon Carbide EV Platforms",
-      "url": "https://www.automotive-iq.com/thermal-management/articles/800v-sic-thermal-management-explained-why-the-whole-cooling-system-has-to-change?utm_medium=RSS",
-      "summary": "The shift to 800V silicon carbide inverter systems necessitates a comprehensive redesign of electric vehicle battery enclosure cooling architectures. Engineers must adapt structural coolant loops and thermal barriers integrated directly into the chassis floorpan.",
-      "image_url": "tata-sierra-ev.jpg",
+      "title": "Integration of Humanoid Robotics in BIW Manufacturing Fixtures",
+      "url": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
+      "summary": "Volvo is deploying advanced humanoid robots to assist with precise fixture placement and assembly in body shops. This manufacturing automation aims to improve dimensional accuracy and repeatability across high-mix structural welding lines.",
+      "image_url": "https://cdn.motor1.com/images/mgl/2N91gp/s3/hexagon-robotics-aeon-robot-in-training-at-volvo-cars-ghent.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Gordon Murray Automotive Develops New Lightweight Supercar Platform",
+      "url": "https://www.motor1.com/news/816978/gordon-murray-next-gma-car/",
+      "summary": "GMA's upcoming vehicle relies on a completely fresh platform architecture designed to maximize torsional rigidity through advanced lightweight composite construction. The structural engineering focus prioritizes pure track dynamics and exceptional power-to-weight ratios.",
+      "image_url": "https://cdn.motor1.com/images/mgl/0egeNV/s3/gordon-murray-automotive-t.50s-niki-lauda-final-testing.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "TVR Griffith Production Shifts to Lotus Facility Utilizing Bonded Aluminum Chassis",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/exclusive-tvr-rebirth-back-new-owner-prepares-build-griffith-lotus-factory",
+      "summary": "The revived TVR Griffith will enter production at the Hethel factory, leveraging proven bonded aluminum chassis technology. This lightweight structural approach guarantees high bending and torsional stiffness essential for sports car crashworthiness and handling.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/tvr_hethel_nov_27th.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Aerodynamic Carbon Composite Monocoque Design of the Ford GT41 Le Mans Hypercar",
+      "url": "https://www.autocar.co.uk/car-news/features/ford-reveals-gt41-le-mans-hypercar-can-it-beat-ferrari-again",
+      "summary": "Ford's latest endurance racer features an advanced carbon-fiber monocoque optimized for extreme aerodynamic downforce and structural crash safety. The chassis layout integrates a structural powertrain stress member designed to handle severe racing loads.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/20261116as-fordunveil-2197.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Aptera Delivers First Solar-Powered EV Utilizing Composite Spaceframe Architecture",
+      "url": "https://www.caranddriver.com/news/a74552738/aptera-motors-first-customer-car/",
+      "summary": "Aptera's production vehicle employs a lightweight composite spaceframe structure designed to minimize mass while providing structural protection for occupants. The aerodynamic body shell integrates structural solar panels directly into the load-bearing exterior envelope.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/3e976711-dd8d-4997-b7ef-38d8a7ac3900.jpeg",
       "category": "Structural Engineering"
     }
   ]
