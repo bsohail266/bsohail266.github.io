@@ -1,44 +1,44 @@
 {
   "biw_news": [
     {
-      "title": "Hydraulic-Actuated Shapeshifting Steering Wheel Architecture Patent",
-      "url": "https://www.motor1.com/news/817004/porsche-shapeshifting-sport-steering-wheel/",
-      "summary": "Patent filings reveal an innovative structural steering wheel layout utilizing internal hydraulic grip zones and extending composite paddles. This mechanism dynamically alters the wheel's geometry to enhance driver control forces without compromising structural integrity.",
-      "image_url": "https://cdn.motor1.com/images/mgl/7Z1Aqo/s3/porsche-taycan-gts-e-shift-paddles-and-e-shift-mode-switch-2026.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Integration of Humanoid Robotics in BIW Manufacturing Fixtures",
+      "title": "Volvo Integrates Humanoid Robotics for Body Shop Fixture Automation",
       "url": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
-      "summary": "Volvo is deploying advanced humanoid robots to assist with precise fixture placement and assembly in body shops. This manufacturing automation aims to improve dimensional accuracy and repeatability across high-mix structural welding lines.",
+      "summary": "Volvo is deploying advanced humanoid robots in its Ghent manufacturing plant to handle complex fixture placement tasks. This automation integration aims to optimize precision assembly and repeatability within the primary body-in-white production line.",
       "image_url": "https://cdn.motor1.com/images/mgl/2N91gp/s3/hexagon-robotics-aeon-robot-in-training-at-volvo-cars-ghent.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Gordon Murray Automotive Develops New Lightweight Supercar Platform",
-      "url": "https://www.motor1.com/news/816978/gordon-murray-next-gma-car/",
-      "summary": "GMA's upcoming vehicle relies on a completely fresh platform architecture designed to maximize torsional rigidity through advanced lightweight composite construction. The structural engineering focus prioritizes pure track dynamics and exceptional power-to-weight ratios.",
-      "image_url": "https://cdn.motor1.com/images/mgl/0egeNV/s3/gordon-murray-automotive-t.50s-niki-lauda-final-testing.jpg",
+      "title": "Porsche Patents Adaptive Shapeshifting Steering Architecture",
+      "url": "https://www.motor1.com/news/817004/porsche-shapeshifting-sport-steering-wheel/",
+      "summary": "Porsche has filed patents for an innovative steering wheel featuring hydraulic grip zones and dynamic structural elements. The design alters mechanical feedback and geometry in real-time under high-performance driving modes to improve structural interaction.",
+      "image_url": "https://cdn.motor1.com/images/mgl/7Z1Aqo/s3/porsche-taycan-gts-e-shift-paddles-and-e-shift-mode-switch-2026.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "TVR Griffith Production Shifts to Lotus Facility Utilizing Bonded Aluminum Chassis",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/exclusive-tvr-rebirth-back-new-owner-prepares-build-griffith-lotus-factory",
-      "summary": "The revived TVR Griffith will enter production at the Hethel factory, leveraging proven bonded aluminum chassis technology. This lightweight structural approach guarantees high bending and torsional stiffness essential for sports car crashworthiness and handling.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/tvr_hethel_nov_27th.jpg",
+      "title": "Foxconn Registers Platform Architecture for Electric SUV in India",
+      "url": "https://www.rushlane.com/iphone-assembler-to-making-cars-foxconn-electric-suv-patented-in-india-12562343.html",
+      "summary": "Foxconn has patented its dedicated Model A+ electric vehicle platform design, showcasing a scalable skateboard chassis architecture. The structural layout emphasizes modular battery integration and optimized load paths for crash energy management.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Aerodynamic Carbon Composite Monocoque Design of the Ford GT41 Le Mans Hypercar",
-      "url": "https://www.autocar.co.uk/car-news/features/ford-reveals-gt41-le-mans-hypercar-can-it-beat-ferrari-again",
-      "summary": "Ford's latest endurance racer features an advanced carbon-fiber monocoque optimized for extreme aerodynamic downforce and structural crash safety. The chassis layout integrates a structural powertrain stress member designed to handle severe racing loads.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/20261116as-fordunveil-2197.jpg",
+      "title": "Polestar Formula 2030 Concept Previews Next-Gen Lightweight Monocoque Design",
+      "url": "https://www.carsuk.net/polestar-formula-2030-concept-previews-polestars-future-and-the-front-of-the-next-polestar-2/",
+      "summary": "The Polestar Formula 2030 Concept previews advanced lightweight composite methodologies and structural design cues for upcoming vehicle generations. It emphasizes high-strength structural topology optimization to maximize torsional rigidity while shedding dead weight.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Polestar-Formula-2030-Concept-Front-W-590x324.webp",
       "category": "Structural Engineering"
     },
     {
-      "title": "Aptera Delivers First Solar-Powered EV Utilizing Composite Spaceframe Architecture",
+      "title": "NEVS Prototype EV Fleet Heads to Auction Highlighting Failed Skateboard Platforms",
+      "url": "https://www.caranddriver.com/news/a74552798/swedish-evs-nevs-saab-auction/",
+      "summary": "Four rare prototype electric vehicles developed by NEVS are heading to auction, offering rare insight into transitional skateboard chassis design. The unbuilt architectures reveal legacy engineering efforts to adapt traditional subframes for high-voltage battery enclosures.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/29befa51-5387-498e-a634-abb7d13facc5.jpeg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Aptera Achieves Production Milestone with First Composite-Intensive Solar EV",
       "url": "https://www.caranddriver.com/news/a74552738/aptera-motors-first-customer-car/",
-      "summary": "Aptera's production vehicle employs a lightweight composite spaceframe structure designed to minimize mass while providing structural protection for occupants. The aerodynamic body shell integrates structural solar panels directly into the load-bearing exterior envelope.",
+      "summary": "Aptera has completed its first customer vehicle, featuring an ultra-lightweight carbon fiber-intensive composite monocoque body shell. The aerodynamic structure prioritizes minimal drag coefficients alongside high specific stiffness and structural crashworthiness.",
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/3e976711-dd8d-4997-b7ef-38d8a7ac3900.jpeg",
       "category": "Structural Engineering"
     }
