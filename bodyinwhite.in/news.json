@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Volvo Integrates Humanoid Robotics for Body Shop Fixture Automation",
-      "url": "https://www.motor1.com/news/816994/volvo-humanoid-robots-ghent-factory/",
-      "summary": "Volvo is deploying advanced humanoid robots in its Ghent manufacturing plant to handle complex fixture placement tasks. This automation integration aims to optimize precision assembly and repeatability within the primary body-in-white production line.",
-      "image_url": "https://cdn.motor1.com/images/mgl/2N91gp/s3/hexagon-robotics-aeon-robot-in-training-at-volvo-cars-ghent.jpg",
+      "title": "Chassis Rigidity and Structural Evolution in the Porsche Boxster Generation",
+      "url": "https://www.autocar.co.uk/car-news/used-cars/porsche-boxster-30-1996-original-meets-final-ice-car",
+      "summary": "Analyzing three decades of mid-engine platform development highlights major advancements in torsional rigidity and chassis competence. The comparison illustrates how structural optimization and lightweight material strategies evolved from the 1996 original to the final internal combustion variants.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/porsche-boxster-twin-2026-jh-39_1.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Porsche Patents Adaptive Shapeshifting Steering Architecture",
-      "url": "https://www.motor1.com/news/817004/porsche-shapeshifting-sport-steering-wheel/",
-      "summary": "Porsche has filed patents for an innovative steering wheel featuring hydraulic grip zones and dynamic structural elements. The design alters mechanical feedback and geometry in real-time under high-performance driving modes to improve structural interaction.",
-      "image_url": "https://cdn.motor1.com/images/mgl/7Z1Aqo/s3/porsche-taycan-gts-e-shift-paddles-and-e-shift-mode-switch-2026.jpg",
+      "title": "Tactical Vehicle Armor Integration: Ashok Leyland's Blast-Protected Body Structure",
+      "url": "https://www.rushlane.com/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-protected-12562489.html",
+      "summary": "Engineering a 28-seater tactical vehicle requires advanced ballistic steel configurations and underbody blast-deflection architecture. The structural design incorporates specialized high-yield armor plates and energy-dissipating frames to safeguard occupants against severe explosive threats.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Foxconn Registers Platform Architecture for Electric SUV in India",
-      "url": "https://www.rushlane.com/iphone-assembler-to-making-cars-foxconn-electric-suv-patented-in-india-12562343.html",
-      "summary": "Foxconn has patented its dedicated Model A+ electric vehicle platform design, showcasing a scalable skateboard chassis architecture. The structural layout emphasizes modular battery integration and optimized load paths for crash energy management.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg",
+      "title": "Thermal Management Architecture Redesign for 800V Silicon Carbide Inverter Integration",
+      "url": "https://www.automotive-iq.com/thermal-management/articles/800v-sic-thermal-management-explained-why-the-whole-cooling-system-has-to-change?utm_medium=RSS",
+      "summary": "The shift to 800-volt architectures and Silicon Carbide power electronics mandates a comprehensive overhaul of EV structural cooling layouts. Engineers must redesign coolant flow loops, integration brackets, and battery thermal enclosures to withstand higher power densities.",
+      "image_url": "Lightweight-Materials.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Polestar Formula 2030 Concept Previews Next-Gen Lightweight Monocoque Design",
-      "url": "https://www.carsuk.net/polestar-formula-2030-concept-previews-polestars-future-and-the-front-of-the-next-polestar-2/",
-      "summary": "The Polestar Formula 2030 Concept previews advanced lightweight composite methodologies and structural design cues for upcoming vehicle generations. It emphasizes high-strength structural topology optimization to maximize torsional rigidity while shedding dead weight.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Polestar-Formula-2030-Concept-Front-W-590x324.webp",
+      "title": "Alpine A110 Electric Lightweight Skateboard Architecture Optimization",
+      "url": "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
+      "summary": "Targeting a strict 1,500-kilogram curb weight for an electric sports car demands aggressive mass reduction in the skateboard chassis. Engineers are utilizing advanced aluminum extrusions and composite structural reinforcements to offset heavy battery pack loads.",
+      "image_url": "https://cdn.motor1.com/images/mgl/BX1e6w/s3/alpine-a110-la-scultura-che-anticipa-la-nuova-generazione.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "NEVS Prototype EV Fleet Heads to Auction Highlighting Failed Skateboard Platforms",
-      "url": "https://www.caranddriver.com/news/a74552798/swedish-evs-nevs-saab-auction/",
-      "summary": "Four rare prototype electric vehicles developed by NEVS are heading to auction, offering rare insight into transitional skateboard chassis design. The unbuilt architectures reveal legacy engineering efforts to adapt traditional subframes for high-voltage battery enclosures.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/29befa51-5387-498e-a634-abb7d13facc5.jpeg",
+      "title": "Global EV Battery Pack Manufacturing and Structural Enclosure Integration",
+      "url": "https://www.automotive-iq.com/electrics-electronics/articles/top-5-electric-vehicle-battery-manufacturers-in-the-world?utm_medium=RSS",
+      "summary": "Evaluating leading battery manufacturers reveals critical trends in cell-to-pack (CTP) and cell-to-body (CTB) structural methodologies. Integrating battery cells directly into the vehicle's load-bearing floor assembly significantly enhances torsional rigidity while reducing BIW weight.",
+      "image_url": "digital-twin-automotive.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Aptera Achieves Production Milestone with First Composite-Intensive Solar EV",
-      "url": "https://www.caranddriver.com/news/a74552738/aptera-motors-first-customer-car/",
-      "summary": "Aptera has completed its first customer vehicle, featuring an ultra-lightweight carbon fiber-intensive composite monocoque body shell. The aerodynamic structure prioritizes minimal drag coefficients alongside high specific stiffness and structural crashworthiness.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/3e976711-dd8d-4997-b7ef-38d8a7ac3900.jpeg",
+      "title": "Stellantis Hemi V-8 Powertrain Re-engineering and Engine Bay Structural Packaging",
+      "url": "https://www.caranddriver.com/news/a74568545/new-hemi-v8-engine-development-report/",
+      "summary": "Developing a next-generation internal combustion V-8 engine requires precise front-end structural packaging and crash-load management. Engineers must balance heavy powertrain mass distribution within reinforced subframe mounting points and crumple zones.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2026-ram-1500-hemi-107-68b70de243723.jpg",
       "category": "Structural Engineering"
     }
   ]
