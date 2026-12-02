@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Chassis Rigidity and Structural Evolution in the Porsche Boxster Generation",
-      "url": "https://www.autocar.co.uk/car-news/used-cars/porsche-boxster-30-1996-original-meets-final-ice-car",
-      "summary": "Analyzing three decades of mid-engine platform development highlights major advancements in torsional rigidity and chassis competence. The comparison illustrates how structural optimization and lightweight material strategies evolved from the 1996 original to the final internal combustion variants.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/porsche-boxster-twin-2026-jh-39_1.jpg",
+      "title": "Carbon Fiber Bodywork Integration on the JAS Tensei Honda NSX Restomod",
+      "url": "https://www.motor1.com/news/817525/first-honda-nsx-restomod-carbon-fiber-jas-tensei/",
+      "summary": "The JAS and Pininfarina collaboration showcases an intricate full carbon fiber exterior structure. This advanced composite application significantly reduces body-in-white weight while optimizing torsional rigidity for enhanced structural performance.",
+      "image_url": "https://cdn.motor1.com/images/mgl/P3V7Ar/s3/jas-tensei-honda-nsx-restomod-001-carbon-fiber.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Tactical Vehicle Armor Integration: Ashok Leyland's Blast-Protected Body Structure",
-      "url": "https://www.rushlane.com/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-protected-12562489.html",
-      "summary": "Engineering a 28-seater tactical vehicle requires advanced ballistic steel configurations and underbody blast-deflection architecture. The structural design incorporates specialized high-yield armor plates and energy-dissipating frames to safeguard occupants against severe explosive threats.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg",
+      "title": "Structural Analysis of the McLaren P1 GT Hydraulic Suspension and Chassis Damage",
+      "url": "https://www.motor1.com/news/817509/mclaren-p1-gt-repair-saga/",
+      "summary": "An in-depth look at a rare McLaren P1 GT reveals critical suspension hardpoint stress and hydraulic pump failures within the carbon fiber monocoque chassis. Repairing such ultra-lightweight structures requires specialized bonding and alignment techniques to maintain crashworthiness.",
+      "image_url": "https://cdn.motor1.com/images/mgl/KbZGmb/s3/mclaren-p1-gt-rebuild-project.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Thermal Management Architecture Redesign for 800V Silicon Carbide Inverter Integration",
-      "url": "https://www.automotive-iq.com/thermal-management/articles/800v-sic-thermal-management-explained-why-the-whole-cooling-system-has-to-change?utm_medium=RSS",
-      "summary": "The shift to 800-volt architectures and Silicon Carbide power electronics mandates a comprehensive overhaul of EV structural cooling layouts. Engineers must redesign coolant flow loops, integration brackets, and battery thermal enclosures to withstand higher power densities.",
-      "image_url": "Lightweight-Materials.jpg",
+      "title": "Porsche Details the 800-Volt E-Core Layout for the Electric 718 Boxster Architecture",
+      "url": "https://www.motor1.com/news/817476/porsche-718-boxster-electric-sketch/",
+      "summary": "Porsche's preliminary engineering sketches for the electric 718 Boxster highlight a unique 'E-Core' battery layout designed to mimic mid-engine weight distribution. This specialized battery tray architecture is critical for maintaining rigid torsional boundaries and low polar inertia in a sports car monocoque.",
+      "image_url": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Alpine A110 Electric Lightweight Skateboard Architecture Optimization",
-      "url": "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
-      "summary": "Targeting a strict 1,500-kilogram curb weight for an electric sports car demands aggressive mass reduction in the skateboard chassis. Engineers are utilizing advanced aluminum extrusions and composite structural reinforcements to offset heavy battery pack loads.",
-      "image_url": "https://cdn.motor1.com/images/mgl/BX1e6w/s3/alpine-a110-la-scultura-che-anticipa-la-nuova-generazione.jpg",
+      "title": "JLR Deploys Dedicated D7X-R Aluminum Architecture for Dakar Rally Defender",
+      "url": "https://www.caranddriver.com/news/a74581700/jlr-dakar-rally-return-land-rover-defender-d7x-r/",
+      "summary": "JLR brings its robust D7X-R lightweight aluminum intensive body architecture to extreme off-road motorsport conditions. The modified frame undergoes severe cyclic loading, testing the limits of structural joints and extruded aluminum crash structures.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/fcfbda72-93e0-46c9-9cf8-9f2142a66e59.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Global EV Battery Pack Manufacturing and Structural Enclosure Integration",
-      "url": "https://www.automotive-iq.com/electrics-electronics/articles/top-5-electric-vehicle-battery-manufacturers-in-the-world?utm_medium=RSS",
-      "summary": "Evaluating leading battery manufacturers reveals critical trends in cell-to-pack (CTP) and cell-to-body (CTB) structural methodologies. Integrating battery cells directly into the vehicle's load-bearing floor assembly significantly enhances torsional rigidity while reducing BIW weight.",
-      "image_url": "digital-twin-automotive.png",
+      "title": "Volvo Reconfigures the SPA2 Platform Architecture by Dropping Single-Motor EX90 Variants",
+      "url": "https://www.caranddriver.com/news/a74579899/2027-volvo-ex90-single-motor-dead/",
+      "summary": "Volvo's structural strategy for the SPA2 electric platform now exclusively utilizes dual-motor, all-wheel-drive configurations to handle higher powertrain outputs. The heavy underfloor battery pack acts as an integral structural member, boosting the vehicle's torsional rigidity and side-impact crash resistance.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/6537d048-0e78-422d-a3dc-1f852c21cf84.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Stellantis Hemi V-8 Powertrain Re-engineering and Engine Bay Structural Packaging",
-      "url": "https://www.caranddriver.com/news/a74568545/new-hemi-v8-engine-development-report/",
-      "summary": "Developing a next-generation internal combustion V-8 engine requires precise front-end structural packaging and crash-load management. Engineers must balance heavy powertrain mass distribution within reinforced subframe mounting points and crumple zones.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2026-ram-1500-hemi-107-68b70de243723.jpg",
+      "title": "Vehicle Dynamics and Structural Speed Rating Considerations in Jeep Compass Recall",
+      "url": "https://www.caranddriver.com/news/a74579999/jeep-compass-excess-tire-rating-recall/",
+      "summary": "Jeep has issued a recall affecting body-chassis combinations that could potentially exceed factory tire speed limits. Engineering validation of suspension kinematics, weight ratings, and structural load limits remains paramount during high-speed dynamic maneuvers.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2023-jeep-compass-latitude-4x4-386-647e28b6aa188.jpg",
       "category": "Structural Engineering"
     }
   ]
