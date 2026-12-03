@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Carbon Fiber Bodywork Integration on the JAS Tensei Honda NSX Restomod",
-      "url": "https://www.motor1.com/news/817525/first-honda-nsx-restomod-carbon-fiber-jas-tensei/",
-      "summary": "The JAS and Pininfarina collaboration showcases an intricate full carbon fiber exterior structure. This advanced composite application significantly reduces body-in-white weight while optimizing torsional rigidity for enhanced structural performance.",
-      "image_url": "https://cdn.motor1.com/images/mgl/P3V7Ar/s3/jas-tensei-honda-nsx-restomod-001-carbon-fiber.jpg",
+      "title": "Stellantis Latin American Crashworthiness Evaluation Yields Zero-Star Structural Rating",
+      "url": "https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/",
+      "summary": "The Fiat Fastback recorded critical failures in structural deformation and occupant protection during Latin NCAP assessments. This performance highlights major vulnerabilities in cabin intrusion resistance and body shell energy management under frontal and side impacts.",
+      "image_url": "https://cdn.motor1.com/images/mgl/407GxY/s3/fiat-fastback-no-latin-ncap.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Structural Analysis of the McLaren P1 GT Hydraulic Suspension and Chassis Damage",
-      "url": "https://www.motor1.com/news/817509/mclaren-p1-gt-repair-saga/",
-      "summary": "An in-depth look at a rare McLaren P1 GT reveals critical suspension hardpoint stress and hydraulic pump failures within the carbon fiber monocoque chassis. Repairing such ultra-lightweight structures requires specialized bonding and alignment techniques to maintain crashworthiness.",
-      "image_url": "https://cdn.motor1.com/images/mgl/KbZGmb/s3/mclaren-p1-gt-rebuild-project.jpg",
+      "title": "Massive Curb Weight Metrics Highlight Structural and Packaging Challenges in Modern EV Platforms",
+      "url": "https://www.motor1.com/news/817705/bmw-ix5-heaviest-bmw-ever/",
+      "summary": "The long-wheelbase BMW iX5 reaches a staggering 6,431 pounds, underscoring the immense mass penalties imposed by heavy battery enclosures and reinforced skateboard chassis architectures. Managing high GVWR requires advanced chassis engineering and higher-yield structural alloys to maintain dynamic integrity.",
+      "image_url": "https://cdn.motor1.com/images/mgl/VzbKYK/s3/bmw-ix5-long-wheelbase.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Porsche Details the 800-Volt E-Core Layout for the Electric 718 Boxster Architecture",
-      "url": "https://www.motor1.com/news/817476/porsche-718-boxster-electric-sketch/",
-      "summary": "Porsche's preliminary engineering sketches for the electric 718 Boxster highlight a unique 'E-Core' battery layout designed to mimic mid-engine weight distribution. This specialized battery tray architecture is critical for maintaining rigid torsional boundaries and low polar inertia in a sports car monocoque.",
-      "image_url": "https://cdn.motor1.com/images/mgl/ko8RpQ/s3/porsche-718-boxster-design-illustration-2026.jpg",
+      "title": "Volkswagen MQB-A0-IN Platform Achieves 95 Percent Localization for Body-in-White Manufacturing",
+      "url": "https://www.rushlane.com/new-volkswagen-virtus-e25-ready-production-starts-12562696.html",
+      "summary": "Production commencement of the updated Volkswagen Virtus highlights robust local press shop and stamping capabilities. The body structure continues to utilize advanced high-strength steels optimized for E25 material compliance and torsional rigidity.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "JLR Deploys Dedicated D7X-R Aluminum Architecture for Dakar Rally Defender",
-      "url": "https://www.caranddriver.com/news/a74581700/jlr-dakar-rally-return-land-rover-defender-d7x-r/",
-      "summary": "JLR brings its robust D7X-R lightweight aluminum intensive body architecture to extreme off-road motorsport conditions. The modified frame undergoes severe cyclic loading, testing the limits of structural joints and extruded aluminum crash structures.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/fcfbda72-93e0-46c9-9cf8-9f2142a66e59.jpg",
+      "title": "Lightweight Multi-Material Hybrid Supercar Architecture Keeps Mass Below 1,400 Kilograms",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/mclaren-mcl-820-809bhp-750s-successor-swaps-v8-hybrid-v6",
+      "summary": "Transitioning to a hybrid V6 powertrain demands innovative packaging to house electrical energy storage safely within a lightweight carbon fiber and aluminum monocoque. The resulting body structure balances stringent crash load paths with minimal structural mass.",
+      "image_url": "safety-benchmark.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Volvo Reconfigures the SPA2 Platform Architecture by Dropping Single-Motor EX90 Variants",
-      "url": "https://www.caranddriver.com/news/a74579899/2027-volvo-ex90-single-motor-dead/",
-      "summary": "Volvo's structural strategy for the SPA2 electric platform now exclusively utilizes dual-motor, all-wheel-drive configurations to handle higher powertrain outputs. The heavy underfloor battery pack acts as an integral structural member, boosting the vehicle's torsional rigidity and side-impact crash resistance.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/6537d048-0e78-422d-a3dc-1f852c21cf84.jpg",
+      "title": "Nissan Z NISMO Manual Undergoes Rigorous Chassis Evaluation and Body Stiffness Testing",
+      "url": "https://www.caranddriver.com/reviews/a74423326/2027-nissan-z-nismo-manual-test/",
+      "summary": "Track-focused testing of the Nissan Z NISMO reveals the effectiveness of its stiffened chassis bracing and reinforced suspension mounting points. These structural enhancements significantly improve steering feedback and body control under high lateral g-forces.",
+      "image_url": "digital-twin-automotive.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Vehicle Dynamics and Structural Speed Rating Considerations in Jeep Compass Recall",
-      "url": "https://www.caranddriver.com/news/a74579999/jeep-compass-excess-tire-rating-recall/",
-      "summary": "Jeep has issued a recall affecting body-chassis combinations that could potentially exceed factory tire speed limits. Engineering validation of suspension kinematics, weight ratings, and structural load limits remains paramount during high-speed dynamic maneuvers.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2023-jeep-compass-latitude-4x4-386-647e28b6aa188.jpg",
+      "title": "Aerodynamic Mission Efficiency Platform Adapts Lightweight VW Polo Underpinnings",
+      "url": "https://www.autocar.co.uk/opinion/new-cars/xl1-budget-why-vws-bringing-hyper-efficiency-real-world-evs",
+      "summary": "Leveraging mainstream vehicle architectures to achieve hyper-efficient body profiles requires careful optimization of aerodynamic drag coefficients and panel stamping tolerances. This approach proves that mass-market monocoque stampings can be successfully tuned for minimal energy consumption.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/db2026au00885_large_1.jpg",
       "category": "Structural Engineering"
     }
   ]
