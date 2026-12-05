@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Stellantis Latin American Crashworthiness Evaluation Yields Zero-Star Structural Rating",
-      "url": "https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/",
-      "summary": "The Fiat Fastback recorded critical failures in structural deformation and occupant protection during Latin NCAP assessments. This performance highlights major vulnerabilities in cabin intrusion resistance and body shell energy management under frontal and side impacts.",
-      "image_url": "https://cdn.motor1.com/images/mgl/407GxY/s3/fiat-fastback-no-latin-ncap.jpg",
+      "title": "TVR Finalizes Griffith Sports Car Production at Lotus Hethel Structural Facility",
+      "url": "https://www.caranddriver.com/news/a74615888/tvr-griffith-production-lotus-hethel-performance-hub/",
+      "summary": "The revived TVR Griffith is finally entering series production utilizing advanced sports car manufacturing expertise at Lotus's Hethel facility. This partnership leverages lightweight construction and bonded chassis methodologies crucial for high-performance structural integrity.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/a42cbe37-7824-4deb-9e88-7837c4d2ba4f.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Massive Curb Weight Metrics Highlight Structural and Packaging Challenges in Modern EV Platforms",
-      "url": "https://www.motor1.com/news/817705/bmw-ix5-heaviest-bmw-ever/",
-      "summary": "The long-wheelbase BMW iX5 reaches a staggering 6,431 pounds, underscoring the immense mass penalties imposed by heavy battery enclosures and reinforced skateboard chassis architectures. Managing high GVWR requires advanced chassis engineering and higher-yield structural alloys to maintain dynamic integrity.",
-      "image_url": "https://cdn.motor1.com/images/mgl/VzbKYK/s3/bmw-ix5-long-wheelbase.jpg",
+      "title": "ZF Commences Series Production of Structural Occupant Protection with Lifetec Heat Belt",
+      "url": "https://www.motor1.com/news/817816/zf-lifetec-heat-belt-production/",
+      "summary": "ZF has initiated volume production of its Lifetec Heat Belt, which integrates thermal conductors directly into the webbing without compromising core three-point seat belt load paths. This innovation maintains standard crash test deformation performance while enhancing occupant comfort.",
+      "image_url": "https://cdn.motor1.com/images/mgl/NG694n/s3/zf-lifetec-heated-seat-belt-series-production.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Volkswagen MQB-A0-IN Platform Achieves 95 Percent Localization for Body-in-White Manufacturing",
-      "url": "https://www.rushlane.com/new-volkswagen-virtus-e25-ready-production-starts-12562696.html",
-      "summary": "Production commencement of the updated Volkswagen Virtus highlights robust local press shop and stamping capabilities. The body structure continues to utilize advanced high-strength steels optimized for E25 material compliance and torsional rigidity.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg",
+      "title": "JSW Motors Outlines Platform Strategy Targeting Domestic EV Architecture",
+      "url": "https://www.rushlane.com/jsw-motors-targets-20-market-share-addresses-china-dependence-12562813.html",
+      "summary": "JSW Group is establishing a dedicated, fully in-house vehicle platform designed specifically to support regional EV load requirements within three years. The structural framework aims to optimize battery pack integration and crash energy management independently.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Lightweight Multi-Material Hybrid Supercar Architecture Keeps Mass Below 1,400 Kilograms",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/mclaren-mcl-820-809bhp-750s-successor-swaps-v8-hybrid-v6",
-      "summary": "Transitioning to a hybrid V6 powertrain demands innovative packaging to house electrical energy storage safely within a lightweight carbon fiber and aluminum monocoque. The resulting body structure balances stringent crash load paths with minimal structural mass.",
-      "image_url": "safety-benchmark.jpg",
+      "title": "BMW Integrates M xDrive Four-Wheel Drive Hardware into Compact M2 Architecture",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/bmw-m2-m-xdrive-review-4wd-m2-still-goes-sideways",
+      "summary": "BMW has re-engineered the compact M2 monocoque and underbody to accommodate the complex torque-vectoring transfer case and front axle shafts of the M3 system. This hardware addition requires modified front subframe geometry and localized chassis reinforcement to handle elevated torsional loads.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/bmw-m2-x-drive-review-2026-331.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Nissan Z NISMO Manual Undergoes Rigorous Chassis Evaluation and Body Stiffness Testing",
-      "url": "https://www.caranddriver.com/reviews/a74423326/2027-nissan-z-nismo-manual-test/",
-      "summary": "Track-focused testing of the Nissan Z NISMO reveals the effectiveness of its stiffened chassis bracing and reinforced suspension mounting points. These structural enhancements significantly improve steering feedback and body control under high lateral g-forces.",
-      "image_url": "digital-twin-automotive.png",
+      "title": "Porsche Issues Steering Wheel Harness Recall Impacting Panamera and 911 Safety Systems",
+      "url": "https://www.caranddriver.com/news/a74613052/porsche-panamera-911-airbag-recall/",
+      "summary": "NHTSA has initiated a safety campaign addressing a wiring harness defect within the steering-wheel assembly of Porsche Panamera and 911 models. This electrical anomaly can potentially trigger inadvertent deployment of the driver-side supplemental restraint system.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2025-porsche-911-carrera-153-67b4ae799fd18.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Aerodynamic Mission Efficiency Platform Adapts Lightweight VW Polo Underpinnings",
-      "url": "https://www.autocar.co.uk/opinion/new-cars/xl1-budget-why-vws-bringing-hyper-efficiency-real-world-evs",
-      "summary": "Leveraging mainstream vehicle architectures to achieve hyper-efficient body profiles requires careful optimization of aerodynamic drag coefficients and panel stamping tolerances. This approach proves that mass-market monocoque stampings can be successfully tuned for minimal energy consumption.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/db2026au00885_large_1.jpg",
+      "title": "Automotive Industry Body Calls for Comprehensive MOT Overhaul Targeting Heavy EV Chassis Loads",
+      "url": "https://www.autocar.co.uk/car-news/consumer/industry-calls-mot-overhaul-evs-adas-and-tyres-focus",
+      "summary": "Safety experts are pressing for regulatory updates to vehicle inspection procedures to account for the heavier gross vehicle weight ratings of modern battery-electric architectures. Increased mass places accelerated wear on suspension hardpoints, subframes, and structural components.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/wc-mot-feature20210429_2340.jpg",
       "category": "Structural Engineering"
     }
   ]
