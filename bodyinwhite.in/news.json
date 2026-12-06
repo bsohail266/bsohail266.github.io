@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "TVR Finalizes Griffith Sports Car Production at Lotus Hethel Structural Facility",
+      "title": "TVR Griffith to Utilize Lotus Hethel Facility for Advanced Composite Sports Car Production",
       "url": "https://www.caranddriver.com/news/a74615888/tvr-griffith-production-lotus-hethel-performance-hub/",
-      "summary": "The revived TVR Griffith is finally entering series production utilizing advanced sports car manufacturing expertise at Lotus's Hethel facility. This partnership leverages lightweight construction and bonded chassis methodologies crucial for high-performance structural integrity.",
+      "summary": "The long-awaited TVR Griffith will finally enter production at Lotus's specialized sports car facility, leveraging advanced lightweight manufacturing and bonding techniques. This partnership brings together specialized expertise in structural chassis design and composite body assembly.",
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/a42cbe37-7824-4deb-9e88-7837c4d2ba4f.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "ZF Commences Series Production of Structural Occupant Protection with Lifetec Heat Belt",
+      "title": "ZF Lifetec Initiates Series Production of Innovative Heat Belt Occupant Restraint",
       "url": "https://www.motor1.com/news/817816/zf-lifetec-heat-belt-production/",
-      "summary": "ZF has initiated volume production of its Lifetec Heat Belt, which integrates thermal conductors directly into the webbing without compromising core three-point seat belt load paths. This innovation maintains standard crash test deformation performance while enhancing occupant comfort.",
+      "summary": "ZF has commenced series production of its new structural occupant restraint system, integrating heating conductors directly into the webbing. The design maintains strict crashworthiness compliance and retains full three-point seat belt mechanical performance during a deformation event.",
       "image_url": "https://cdn.motor1.com/images/mgl/NG694n/s3/zf-lifetec-heated-seat-belt-series-production.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "JSW Motors Outlines Platform Strategy Targeting Domestic EV Architecture",
+      "title": "Dodge Reveals 2027 Charger SRT NASCAR Cup Body Structure and Aerodynamics",
+      "url": "https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/",
+      "summary": "Dodge has engineered a specialized tube-frame race car body structure for its 2027 NASCAR return with the new Charger SRT. The vehicle features rigorous roll-cage design and aerodynamic body panel integration tailored for high-speed crash safety and structural rigidity.",
+      "image_url": "https://cdn.motor1.com/images/mgl/W8b2Ro/s3/2027-dodge-charger-nascar-cup-car.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Mahindra BE 7 Spied with Production-Ready EV Platform and Interior Layout",
+      "url": "https://www.rushlane.com/mahindra-be-7-production-ready-interiors-spied-new-details-12562844.html",
+      "summary": "Recent spy shots of the Mahindra BE 7 showcase its dedicated EV skateboard architecture and structural floor pan layout. The rigorous testing phase confirms the integration of battery pack protective enclosures and optimized crash load paths.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-be-7-production-ready-spied.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "JSW Group Outlines Advanced Manufacturing Strategy for Proprietary Vehicle Platform",
       "url": "https://www.rushlane.com/jsw-motors-targets-20-market-share-addresses-china-dependence-12562813.html",
-      "summary": "JSW Group is establishing a dedicated, fully in-house vehicle platform designed specifically to support regional EV load requirements within three years. The structural framework aims to optimize battery pack integration and crash energy management independently.",
+      "summary": "JSW Motors has announced strategic plans to develop an entirely localized automotive platform within three years, requiring robust body shop automation and stamping infrastructure. This engineering push focuses on scaling local supply chains for high-strength steel body components and chassis frameworks.",
       "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "BMW Integrates M xDrive Four-Wheel Drive Hardware into Compact M2 Architecture",
+      "title": "BMW M2 M xDrive Integrates Advanced All-Wheel-Drive Subframe and Chassis Hardpoints",
       "url": "https://www.autocar.co.uk/car-news/new-cars/bmw-m2-m-xdrive-review-4wd-m2-still-goes-sideways",
-      "summary": "BMW has re-engineered the compact M2 monocoque and underbody to accommodate the complex torque-vectoring transfer case and front axle shafts of the M3 system. This hardware addition requires modified front subframe geometry and localized chassis reinforcement to handle elevated torsional loads.",
+      "summary": "The high-performance BMW M2 has adopted the M3's sophisticated front axle subframe and reinforced suspension hardpoints to support an all-wheel-drive configuration. These structural chassis modifications ensure optimal torsional rigidity and precise load transfer under extreme dynamic cornering loads.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/bmw-m2-x-drive-review-2026-331.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Porsche Issues Steering Wheel Harness Recall Impacting Panamera and 911 Safety Systems",
-      "url": "https://www.caranddriver.com/news/a74613052/porsche-panamera-911-airbag-recall/",
-      "summary": "NHTSA has initiated a safety campaign addressing a wiring harness defect within the steering-wheel assembly of Porsche Panamera and 911 models. This electrical anomaly can potentially trigger inadvertent deployment of the driver-side supplemental restraint system.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2025-porsche-911-carrera-153-67b4ae799fd18.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Automotive Industry Body Calls for Comprehensive MOT Overhaul Targeting Heavy EV Chassis Loads",
-      "url": "https://www.autocar.co.uk/car-news/consumer/industry-calls-mot-overhaul-evs-adas-and-tyres-focus",
-      "summary": "Safety experts are pressing for regulatory updates to vehicle inspection procedures to account for the heavier gross vehicle weight ratings of modern battery-electric architectures. Increased mass places accelerated wear on suspension hardpoints, subframes, and structural components.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/wc-mot-feature20210429_2340.jpg",
       "category": "Structural Engineering"
     }
   ]
