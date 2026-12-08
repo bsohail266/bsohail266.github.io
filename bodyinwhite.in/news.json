@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Additive Manufacturing Integration: Enthusiast-Fabricated 3D-Printed Body Panels on Porsche Chassis",
-      "url": "https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/",
-      "summary": "An innovative enthusiast build demonstrates the application of 3D-printed body segments integrated onto a donor platform. The project showcases how layered polymer deposition can be utilized for complex exterior geometries and active aerodynamics.",
-      "image_url": "https://cdn.motor1.com/images/mgl/NG69X2/s3/porsche-911-gt3-3d-printed.jpg",
+      "title": "Advanced Chassis Architecture and Battery Integration in Mahindra BE 6 SPORTEQ and XEV 9S",
+      "url": "https://www.rushlane.com/mahindra-be-6-sporteq-xev-9s-get-new-battery-options-12562999.html",
+      "summary": "Mahindra has expanded battery pack integration configurations for its latest electric vehicle platforms. This architectural update enhances structural enclosure flexibility and optimizes weight distribution within the chassis framework.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/08/mahindra-be6-sporteq-features-8.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Motorsport Safety Architecture: Structural Roll Cage and Tubular Chassis Design of the New Dodge Charger NASCAR Cup Car",
-      "url": "https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/",
-      "summary": "Dodge's return to the NASCAR Cup Series introduces a heavily reinforced tubular steel spaceframe engineered for extreme crashworthiness. The chassis layout prioritizes driver protection, high torsional rigidity, and standardized energy-absorbing crush zones.",
-      "image_url": "https://cdn.motor1.com/images/mgl/W8b2Ro/s3/2027-dodge-charger-nascar-cup-car.jpg",
+      "title": "Chassis Hardpoint Optimization in the Next-Generation Nissan Skyline Prototype",
+      "url": "https://www.motor1.com/news/818013/nissan-skyline-rocket-league-confirmed/",
+      "summary": "Nissan provides early structural insights into its upcoming performance sedan architecture. The engineering approach focuses on enhanced torsional rigidity and refined suspension hardpoint placement for superior vehicle dynamics.",
+      "image_url": "https://cdn.motor1.com/images/mgl/2N9nLz/s3/nissan-skyline-rocket-league-teaser.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Skateboard Platform & Structural Enclosures: BMW iX3 Wins Architecture and Efficiency Accolades",
-      "url": "https://www.carsuk.net/bmw-ix3-is-scottish-car-of-the-year-wins-too-for-toyota-rav4-geely-ex5-polestar-3-and-more/",
-      "summary": "The award-winning BMW iX3 highlights advanced EV platform integration, featuring an optimized battery pack structural enclosure that enhances overall torsional rigidity. The skateboard chassis architecture successfully balances mass distribution and cabin packaging.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/BMW-iX3-Scottish-COTY-2026-W-590x351.webp",
+      "title": "Platform Evolution and Monocoque Rigidity in the Next-Generation VW Golf Mk9",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/vw-considering-chinese-tech-and-340bhp-gti-mk9-golf",
+      "summary": "Volkswagen is restructuring its platform strategy for the upcoming Golf Mk9 to accommodate divergent thermal and electric powertrains. This shift requires adaptable body-in-white structures capable of maintaining high crashworthiness standards across distinct architectures.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/vw_golf_front_studio_render_2026.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Body-in-White Assembly Analysis: Structural Evaluation of Restored Classic Monocoque Platforms",
-      "url": "https://www.autocar.co.uk/car-news/used-cars/how-mgb-was-saved-former-williams-f1-mechanic",
-      "summary": "A meticulous restoration by an F1 veteran provides deep insight into unibody corrosion mitigation and structural seam reinforcement. The build emphasizes the importance of maintaining original chassis load paths and spot-weld integrity in legacy steel structures.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/img_0764_1.jpg",
+      "title": "Skateboard Chassis and Structural Battery Packaging in the New Lexus TZ",
+      "url": "https://www.carsuk.net/new-lexus-tz-the-lexus-challenge-to-the-volvo-ex90-costs-from-75k/",
+      "summary": "Lexus introduces a dedicated battery-electric architecture designed to house large-capacity energy storage systems. The underbody employs high-strength structural extrusions to protect the cell pack and enhance overall torsional stiffness.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Lexus-TZ-Front-First-W-590x326.webp",
       "category": "Structural Engineering"
     },
     {
-      "title": "Chassis Integration and Safety Standards: Evaluating Structural Rigidity in Executive Saloon Platforms",
-      "url": "https://www.autocar.co.uk/car-news/used-cars/ultimate-used-car-how-buy-mercedes-e-class-%C2%A36k",
-      "summary": "An engineering look at executive unibody platforms reveals the long-term durability of high-strength steel cages and laser-welded joints. These structural layouts are designed to maintain crash energy management and passenger cell integrity over hundreds of thousands of miles.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/e-class_e400_all_terrain_2019_1119d.jpg",
+      "title": "Lightweight Spaceframe Design and Off-Road Durability in the Subaru E-Outback",
+      "url": "https://www.carsuk.net/electric-subaru-e-outback-finally-goes-on-sale-costs-from-50k/",
+      "summary": "Subaru's transition to an all-electric crossover platform integrates reinforced subframes and localized hot-formed steel reinforcements. These structural upgrades ensure the body-in-white withstands severe off-road bending moments and impact loads.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Subaru-E-Outback-UK-Front-W-590x367.webp",
       "category": "Structural Engineering"
     },
     {
-      "title": "EV Architecture and Crash Safety: Assessing Structural Deformation Risks in Modern BEV Platforms",
-      "url": "https://www.autocar.co.uk/car-news/consumer/industry-calls-mot-overhaul-evs-adas-and-tyres-focus",
-      "summary": "Industry experts are pushing for regulatory updates regarding heavy battery-electric vehicle platforms and their unique structural load distribution. Higher gross vehicle weights necessitate enhanced suspension hardpoints and robust underbody shielding to protect high-voltage packs during side-pole impacts.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/wc-mot-feature20210429_2340.jpg",
+      "title": "Skateboard Platform Rigidity and Crash Architecture in the Volkswagen ID Polo vs Hyundai Ioniq 3",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/volkswagen-id-polo-vs-hyundai-ioniq-3-which-best-small-ev",
+      "summary": "Compact electric vehicle platforms demand innovative crash load paths to manage frontal impacts within shortened front overhangs. Both models utilize advanced ultra-high-strength steel alloys in the passenger safety cell to optimize occupant protection.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/vw-id-polo-vs-hyundai-ioniq-3-review-2026-158.jpg",
       "category": "Structural Engineering"
     }
   ]
