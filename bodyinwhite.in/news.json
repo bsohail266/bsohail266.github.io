@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Nissan Commits $1.4B to Next-Gen Body-on-Frame Architecture for Frontier and Xterra",
-      "url": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-      "summary": "Nissan is investing $1.4 billion into its North American production infrastructure to manufacture a modernized body-on-frame platform shared across midsize pickups and rugged SUVs. The boxed ladder-frame chassis incorporates high-strength steel hydroformed longitudinal rails designed to elevate torsional stiffness and payload ratings while accommodating hybrid and ICE powertrains.",
-      "image_url": "https://cdn.motor1.com/images/mgl/P3Vbgy/s3/2029-nissan-xterra-teaser.jpg",
+      "title": "Bespoke Chassis Engineering: Monarch Unveils Shortened Defender 100 Structural Conversion",
+      "url": "https://www.motor1.com/news/818482/monarch-defender-100-classic-conversion/",
+      "summary": "Monarch has re-engineered the classic Defender platform by sectioning the Defender 110 body shell and mating it to a custom-fabricated boxed steel ladder chassis. The conversion incorporates revised suspension pick-up points and reinforced structural crossmembers to handle high-output powertrain loads while preserving torsional stiffness.",
+      "image_url": "https://cdn.motor1.com/images/mgl/BX1JyA/s3/monarch-defender-100.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Audi 'C-Sport' Prototypes Confirm Bespoke Mid-Pack Electric Architecture Co-Developed with Porsche",
-      "url": "https://www.autocar.co.uk/car-news/electric-cars/electric-tt-spotted-2028-audi-c-sport-coupe-appears-final-form",
-      "summary": "Road testing of Audi's upcoming 'C-Sport' reveals structural packaging derived from the bespoke electric sports car architecture shared with Porsche's next-generation 718. The chassis utilizes a dedicated mid-pack battery containment structure behind the passenger cell, achieving optimal central mass distribution while maintaining an ultra-low floor pan and high torsional monocoque rigidity.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/audi-c-sport-spies-2026-011.jpg",
+      "title": "Ford Teases Frontline Utility Truck Utilizing Ruggedized Body-on-Frame Architecture",
+      "url": "https://www.caranddriver.com/news/a74678505/2027-ford-frontline-work-truck-teaser/",
+      "summary": "Ford's upcoming Frontline commercial utility vehicle leverages an optimized ladder-frame platform designed to withstand demanding structural duty cycles in global commercial markets. The body-in-white prioritizes simplified sheet metal pressings and high-durability steel sections to minimize assembly complexity and repair lifecycle costs.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/79114b61-9214-4be5-9316-2a5d830ddb06.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Maserati Levante to Utilize Multi-Material Flexible Platform Architecture for Multi-Energy Powertrains",
+      "title": "Mercedes-Benz GLB EV Employs Modular MMA Architecture with Structural 85 kWh Pack Enclosure",
+      "url": "https://www.rushlane.com/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range-12563334.html",
+      "summary": "The second-generation Mercedes-Benz GLB EV incorporates the scalable MMA platform, utilizing a load-bearing 85 kWh battery enclosure integrated into the underbody floorpan. This skateboard architecture utilizes high-strength steel sills and structural side-impact intrusion members to deliver enhanced lateral impact crashworthiness.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Lexus TZ Integrates Dedicated Three-Row BEV Architecture and Rigid Floor Structure",
+      "url": "https://www.carsuk.net/new-lexus-tz-the-lexus-challenge-to-the-volvo-ex90-costs-from-75k/",
+      "summary": "The all-new Lexus TZ three-row electric SUV demonstrates advanced underbody engineering designed to maximize passenger envelope volume and torsional rigidity. The architecture features reinforced multi-link suspension subframes and extruded aluminum crash structures engineered to meet rigorous international side-pole impact standards.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Lexus-TZ-Front-First-W-590x326.webp",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Next-Gen Maserati Levante to Utilize Flexible STLA Large Multi-Energy Monocoque Platform",
       "url": "https://www.autocar.co.uk/car-news/new-cars/new-maserati-levante-due-2028-%E2%80%93-new-v8-hybrid-v6-or-ev-power",
-      "summary": "Maserati's upcoming 2028 Levante SUV is engineered on a flexible, multi-energy monocoque architecture capable of packaging high-output combustion engines, hybrids, and dense BEV battery enclosures. The body structure relies on an optimized mix of hot-stamped boron steels and aluminum structural castings to balance crash-load attenuation with mass efficiency.",
+      "summary": "Maserati's 2028 Levante redesign is set to adopt Stellantis' modular STLA Large architecture, designed to accommodate ICE, hybrid, and fully electric structural floorpans on the same assembly tooling. The BIW incorporates mixed-material cold stamping and cast aluminum shock towers to minimize curb weight while supporting multi-energy powertrain packaging.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/maserati_levante_05.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "High-Modulus Carbon Fiber Structural Aero Package Engineered for Lamborghini Temerario",
-      "url": "https://www.motor1.com/news/818244/mansory-lamborghini-temerario-tuning/",
-      "summary": "An extensive pre-preg carbon fiber aerodynamic conversion has been developed for the Lamborghini Temerario, interfacing directly with the vehicle's lightweight aluminum spaceframe. The composite components yield significant mass reduction over outer structural panels while withstanding high aero loading to stabilize the front and rear chassis under high-speed dynamic stress.",
-      "image_url": "https://cdn.motor1.com/images/mgl/OoZNqy/s3/lamborghini-temerario-by-mansory.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Audi's Proposed $4B North American Stamping and Body Assembly Facility Faces Corporate Delay",
+      "title": "Volkswagen Board Pauses $4B Georgia BIW Manufacturing Facility Dedicated to Audi Full-Size SUV Platform",
       "url": "https://www.motor1.com/news/818452/audi-q9-us-plant-decision/",
-      "summary": "Volkswagen Group leadership has deferred approval of a $4 billion assembly and body-in-white plant in Georgia intended to localize production of Audi's full-size SUV architecture. The facility plan integrates automated press lines, hot stamping technology, and automated structural joining cells designed specifically for large-footprint unibody platforms.",
+      "summary": "Audi's proposed manufacturing footprint in Perry, Georgia\u2014planned for large-scale BIW stamping and body assembly for upcoming full-size SUV architectures\u2014faces strategic capital review by Volkswagen Group. The delayed facility is engineered to incorporate advanced automated laser joining lines and press hardening technology for premium vehicle monocoques.",
       "image_url": "https://cdn.motor1.com/images/mgl/Vzb4MK/s3/2027-audi-sq7.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Lexus TZ Validates Dedicated Three-Row Skateboard Chassis with Structural Battery Integration",
-      "url": "https://www.carsuk.net/new-lexus-tz-the-lexus-challenge-to-the-volvo-ex90-costs-from-75k/",
-      "summary": "The newly detailed Lexus TZ premium SUV implements a dedicated electric vehicle platform with a fully integrated underfloor structural battery enclosure acting as a stressed member. Engineered with multi-path longitudinal and transverse load-distribution rails, the floor structure improves vehicle torsional rigidity and delivers critical side-pole impact protection across all three seating rows.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Lexus-TZ-Front-First-W-590x326.webp",
       "category": "Structural Engineering"
     }
   ]
