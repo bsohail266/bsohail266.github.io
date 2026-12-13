@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Bespoke Chassis Engineering: Monarch Unveils Shortened Defender 100 Structural Conversion",
+      "title": "Carbon Fiber Composites and Lightweight Structural Integration in the BMW M2",
+      "url": "https://www.autocar.co.uk/car-news/used-cars/my-carbon-covered-bmw-m2-has-more-power-than-an-m3",
+      "summary": "This modified BMW M2 highlights the implementation of extensive carbon fiber composite components to reduce vehicle mass and improve power-to-weight ratios. Such lightweight material applications are critical for optimizing structural integrity and handling dynamics in high-performance sports car architectures.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/img_0567.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Chassis Re-Engineering and Rigid Spaceframe Conversion in the Monarch Defender 100",
       "url": "https://www.motor1.com/news/818482/monarch-defender-100-classic-conversion/",
-      "summary": "Monarch has re-engineered the classic Defender platform by sectioning the Defender 110 body shell and mating it to a custom-fabricated boxed steel ladder chassis. The conversion incorporates revised suspension pick-up points and reinforced structural crossmembers to handle high-output powertrain loads while preserving torsional stiffness.",
+      "summary": "The hand-built Monarch Defender 100 features a heavily modified and shortened chassis designed to withstand high-output V8 powertrain forces. Engineers utilized a customized structural foundation to maintain torsional rigidity despite the shortened wheelbase configuration.",
       "image_url": "https://cdn.motor1.com/images/mgl/BX1JyA/s3/monarch-defender-100.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Ford Teases Frontline Utility Truck Utilizing Ruggedized Body-on-Frame Architecture",
-      "url": "https://www.caranddriver.com/news/a74678505/2027-ford-frontline-work-truck-teaser/",
-      "summary": "Ford's upcoming Frontline commercial utility vehicle leverages an optimized ladder-frame platform designed to withstand demanding structural duty cycles in global commercial markets. The body-in-white prioritizes simplified sheet metal pressings and high-durability steel sections to minimize assembly complexity and repair lifecycle costs.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/79114b61-9214-4be5-9316-2a5d830ddb06.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Mercedes-Benz GLB EV Employs Modular MMA Architecture with Structural 85 kWh Pack Enclosure",
+      "title": "Structural Enclosures and High-Capacity Battery Integration in the 2027 Mercedes-Benz GLB EV",
       "url": "https://www.rushlane.com/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range-12563334.html",
-      "summary": "The second-generation Mercedes-Benz GLB EV incorporates the scalable MMA platform, utilizing a load-bearing 85 kWh battery enclosure integrated into the underbody floorpan. This skateboard architecture utilizes high-strength steel sills and structural side-impact intrusion members to deliver enhanced lateral impact crashworthiness.",
+      "summary": "The second-generation Mercedes-Benz GLB EV incorporates an 85 kWh battery pack acting as an integral structural element within the platform architecture. This design enhances the vehicle's lower torsional rigidity while optimizing occupant safety and crash energy management.",
       "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Lexus TZ Integrates Dedicated Three-Row BEV Architecture and Rigid Floor Structure",
-      "url": "https://www.carsuk.net/new-lexus-tz-the-lexus-challenge-to-the-volvo-ex90-costs-from-75k/",
-      "summary": "The all-new Lexus TZ three-row electric SUV demonstrates advanced underbody engineering designed to maximize passenger envelope volume and torsional rigidity. The architecture features reinforced multi-link suspension subframes and extruded aluminum crash structures engineered to meet rigorous international side-pole impact standards.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/11/Lexus-TZ-Front-First-W-590x326.webp",
+      "title": "Manufacturing Facility Restructuring and Body Shop Investments for Future Nissan Platforms",
+      "url": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
+      "summary": "Nissan's multi-billion dollar injection into American manufacturing facilities involves complete re-tooling of body shops and press lines. These upgrades are necessary to support advanced joining technologies and stamping processes for upcoming rugged vehicle architectures.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/57ce95d6-ce46-4ba7-88a6-3ed3085f04fb.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Next-Gen Maserati Levante to Utilize Flexible STLA Large Multi-Energy Monocoque Platform",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/new-maserati-levante-due-2028-%E2%80%93-new-v8-hybrid-v6-or-ev-power",
-      "summary": "Maserati's 2028 Levante redesign is set to adopt Stellantis' modular STLA Large architecture, designed to accommodate ICE, hybrid, and fully electric structural floorpans on the same assembly tooling. The BIW incorporates mixed-material cold stamping and cast aluminum shock towers to minimize curb weight while supporting multi-energy powertrain packaging.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/maserati_levante_05.jpg",
+      "title": "Chassis Dynamics and Direct Connection Structural Bolt-On Enhancements for the Dodge Charger",
+      "url": "https://www.caranddriver.com/news/a74656395/2027-dodge-charger-direct-connection-parts-tested/",
+      "summary": "Evaluating the 2027 Dodge Charger Scat Pack with Direct Connection chassis parts reveals how factory-backed subframe and suspension stiffening components alter dynamic load transfer. These structural reinforcements help manage increased torque loads and improve high-speed chassis stability.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/290df930-ce05-4802-861e-9ef49fdccee5.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Volkswagen Board Pauses $4B Georgia BIW Manufacturing Facility Dedicated to Audi Full-Size SUV Platform",
-      "url": "https://www.motor1.com/news/818452/audi-q9-us-plant-decision/",
-      "summary": "Audi's proposed manufacturing footprint in Perry, Georgia\u2014planned for large-scale BIW stamping and body assembly for upcoming full-size SUV architectures\u2014faces strategic capital review by Volkswagen Group. The delayed facility is engineered to incorporate advanced automated laser joining lines and press hardening technology for premium vehicle monocoques.",
-      "image_url": "https://cdn.motor1.com/images/mgl/Vzb4MK/s3/2027-audi-sq7.jpg",
+      "title": "Body Shop Automation and Stamping Line Technology Shifts in Chinese Manufacturing",
+      "url": "https://www.autocar.co.uk/car-news/business-manufacturing/china-forces-car-makers-slow-rapid-development-over-tech-concerns",
+      "summary": "Chinese regulatory shifts forcing automakers to slow down unproven vehicle technology deployment directly impact body manufacturing and structural validation phases. Slower development cycles allow for rigorous testing of advanced sheet metal stamping, hot stamping, and laser welding joints before mass production.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/chinese_car_technology.jpeg",
       "category": "Structural Engineering"
     }
   ]
