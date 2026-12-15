@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Carbon-Fiber Intensive BMW M2 Structural Enhancements",
-      "url": "https://www.autocar.co.uk/car-news/used-cars/my-carbon-covered-bmw-m2-has-more-power-m3",
-      "summary": "This extensively modified BMW M2 utilizes lightweight carbon fiber body components to reduce overall mass and improve power-to-weight ratios. The integration of composite materials enhances structural rigidity while optimizing vehicle dynamics.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/img_0567.jpg",
+      "title": "Acura NSX Zanardi Edition Achieves Significant Weight Savings Through Specialized Structural Engineering",
+      "url": "https://www.motor1.com/news/818889/acura-nsx-zanardi-edition-price/",
+      "summary": "This rare 1999 Acura NSX Zanardi Edition demonstrates extreme mass reduction by shedding 149 pounds through a fixed-roof monocoque architecture and unique mechanical hardware. Such targeted weight savings directly optimize the power-to-weight ratio and enhance the structural stiffness of the aluminum-intensive chassis.",
+      "image_url": "https://cdn.motor1.com/images/mgl/lE40pN/s3/1999-acura-nsx-zanardi-edition-22-for-sale.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "800V Silicon Carbide Inverter Architecture and Thermal Management Integration",
-      "url": "https://www.automotive-iq.com/thermal-management/articles/800v-sic-thermal-management-explained-why-the-whole-cooling-system-has-to-change?utm_medium=RSS",
-      "summary": "The shift toward 800V architectures and silicon carbide inverters requires a comprehensive redesign of EV thermal management systems and structural packaging. Integrating these advanced high-voltage components necessitates modified coolant loops and battery tray cooling integration.",
-      "image_url": "WATT-EV-Donut-Lab-Lightweight-Aluminium-Torqu.jpg",
+      "title": "McLaren Reveals Advanced Formula 1 Chassis Design and Composite Construction Strategy",
+      "url": "https://www.motor1.com/news/818873/mclaren-mcl41-f1-sale/",
+      "summary": "The upcoming McLaren F1 race car showcases cutting-edge carbon fiber composite monocoque engineering designed for extreme crashworthiness and torsional rigidity. Collectors acquiring the chassis gain direct insight into top-tier motorsport structural safety and lightweight material applications.",
+      "image_url": "https://cdn.motor1.com/images/mgl/NG64pn/s3/mclaren-mcl40.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Renault Megane EV Chassis Tuning and Structural Rigidity Updates",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/renault-megane-driven-updated-ev-hatch-gets-range-and-fun-boost",
-      "summary": "The updated Renault Megane EV features a revised chassis tuning designed to optimize handling dynamics alongside battery capacity improvements. The structural integration of the high-voltage pack provides a low center of gravity and heightened torsional rigidity.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-megane-review-2026-152.jpg",
+      "title": "Lucid Air Addresses Passenger Retention Joint Integrity in Front Airbag Safety Recall",
+      "url": "https://www.motor1.com/news/818877/lucid-air-passenger-airbag-recall/",
+      "summary": "Recall 26V803 highlights a critical supplier retention joint defect within the interior assembly of Lucid Air sedans affecting front passenger protection. Ensuring structural and mechanical fastening integrity is vital for maintaining proper occupant kinematics during crash events.",
+      "image_url": "https://cdn.motor1.com/images/cdn.motor1.com/images/mgl/zxVW3L/s3/2025-lucid-air-pure.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Next-Generation Infiniti and Nissan Rear-Wheel-Drive Platform Architecture",
-      "url": "https://www.caranddriver.com/news/a74687368/2027-nissan-skyline-revealed/",
-      "summary": "The newly introduced rear-wheel-drive platform underpinnings deliver advanced longitudinal powertrain layouts for upcoming sports sedans. The body structure incorporates high-strength steel grades to handle complex torsional loads and enhance crash energy management.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2eecb81d-db14-4654-b2a0-26f61f9b84f4.jpg",
+      "title": "Automotive Supply Chain Dynamics Impact Vehicle Production Across Multiple North American Manufacturing Plants",
+      "url": "https://www.motor1.com/news/818839/stellantis-pausing-production-nine-factories/",
+      "summary": "Stellantis's decision to idle nine assembly plants underscores broader inventory imbalances affecting body shop and stamping line schedules. Managing production cadence requires sophisticated alignment between press shop output and final BIW assembly lines.",
+      "image_url": "https://cdn.motor1.com/images/mgl/YAb4oq/s3/2025-ram-1500-at-sterling-heights-assembly-plant-shap.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Swindon Powertrain High-Revving Flat-Six Structural Crate Engine",
-      "url": "https://www.caranddriver.com/news/a74682045/porsche-911-swindon-powertrain-flat-six-crate-engine/",
-      "summary": "Engineered for classic Porsche 911 chassis integration, this 3.0-liter flat-six crate engine delivers 400 horsepower while maintaining strict dimensional compatibility. Its compact block architecture allows seamless fitment into existing rear-engine structural bays without chassis modification.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/9b615e31-1971-4b8d-a555-677b9faf2e67.jpg",
+      "title": "Comprehensive Continental Tyre Testing Protocol Emphasizes Rigorous Structural Durability Metrics",
+      "url": "https://www.autocar.co.uk/car-news/advertising-promotions-promoted-by-kwik-fit/%C2%A3300m-and-16m-miles-what-does-it-really-take",
+      "summary": "Continental's multi-stage development program exposes tire carcasses to extensive multi-continental testing to ensure structural integrity under extreme thermal and mechanical loads. Advanced simulation and physical validation are crucial for managing load transfer between the contact patch and vehicle suspension hardpoints.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/untitled-1_8.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Ford Ranger Raptor Long-Term Arctic Durability and Frame Stress Evaluation",
-      "url": "https://www.caranddriver.com/features/a74642428/arctic-circle-by-ford-ranger-raptor/",
-      "summary": "Subjecting the Ford Ranger Raptor frame to extreme sub-zero endurance testing across the Northwest Territories reveals critical insights into chassis fatigue resistance. The ladder frame structure and heavy-duty suspension hardpoints undergo severe dynamic loading in harsh environments.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/b8854b2f-2db2-49c0-a1fb-c1c2e0b10b10.jpg",
+      "title": "Global EV Market Analysis Highlights Structural Battery Integration and Manufacturing Dominance",
+      "url": "https://www.automotive-iq.com/electrics-electronics/articles/top-5-electric-vehicle-battery-manufacturers-in-the-world?utm_medium=RSS",
+      "summary": "An evaluation of leading EV battery manufacturers reveals accelerating advancements in cell-to-pack and cell-to-chassis structural integration technologies. Optimizing battery pack enclosures as primary load-bearing members remains a core focus for BIW engineers seeking to offset high vehicle mass.",
+      "image_url": "tata-sierra-ev.jpg",
       "category": "Structural Engineering"
     }
   ]
