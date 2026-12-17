@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Renault Twingo Crash Performance Evaluated Under Euro NCAP Structural Protocols",
+      "title": "BYD Denza Z Achieves N\u00fcrburgring EV Record Utilizing Integrated Safety Roll Cage",
+      "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
+      "summary": "The Denza Z Racing shattered the N\u00fcrburgring EV benchmark, relying on a precision-welded safety roll cage that significantly enhances torsional rigidity and structural integrity under extreme lateral loads. This deployment underscores the vital intersection of cabin safety structures and high-performance chassis dynamics.",
+      "image_url": "https://cdn.motor1.com/images/mgl/Mk6AZN/s3/byd-denza-z-sets-nurburgring-record.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Peugeot Commences Engineering on Tri-Motor Space-Frame Hyper-Hatch",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/peugeot-plans-make-805bhp-e-t16-production-reality",
+      "summary": "Peugeot has initiated structural design work for a dedicated space-frame chassis to house its high-output tri-motor electric powertrain. The bespoke tubular architecture is engineered to manage extreme torsional forces and optimize lightweight load paths for the 805-bhp e-T16.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/matthowell_e-t16_015.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "ANCAP Crash Testing Exposes Severe Structural Deficiencies in Recent Truck and SUV Evaluations",
+      "url": "https://www.motor1.com/news/819174/three-vehicles-zero-stars-ancap-crash-test/",
+      "summary": "Recent ANCAP crash evaluations revealed critical cabin deformation and poor energy management in multiple truck and SUV models, resulting in zero-star safety ratings. These failures highlight deficiencies in primary load-bearing path dissipation and crashworthiness compliance during high-speed frontal and side impacts.",
+      "image_url": "https://cdn.motor1.com/images/mgl/nA8vwk/s3/foton-tunland-gets-zero-star-rating-in-ancap-crash-test.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Audi Confirms US-Bound Rugged SUV Leveraging Body-on-Frame Scout Platform Architecture",
+      "url": "https://www.motor1.com/news/819243/audi-rugged-suv-scout-platform/",
+      "summary": "Audi's upcoming rugged US-bound SUV will utilize a heavy-duty body-on-frame architecture shared with Scout Motors. This robust structural foundation is specifically designed to handle high torsional articulation and severe off-road bending moments.",
+      "image_url": "safety-benchmark.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Porsche Converts 911 GT3 Cup Chassis with 75 Motorsport-Grade Modifications",
+      "url": "https://www.motor1.com/news/819194/porsche-911-gt3-cup-rally/",
+      "summary": "Prospeed Competition has comprehensively re-engineered the Porsche 911 GT3 Cup monocoque chassis, introducing 75 structural and reinforcement modifications for grueling rally stages. The updates focus on localized subframe stiffening, underbody protection plates, and specialized roll-cage tie-ins.",
+      "image_url": "https://cdn.motor1.com/images/mgl/VzbwKB/s3/porsche-911-gt3-cup-with-rally-gt-kit.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Euro NCAP Evaluates Renault Twingo Structural Crashworthiness and ADAS Integration",
       "url": "https://www.autocar.co.uk/car-news/new-cars/did-renault-twingo-get-raw-deal-euro-ncap-testing",
-      "summary": "Euro NCAP crash testing highlights the structural deformation and safety system limitations of the new electric city car. Engineers must balance mass constraints with crashworthiness demands to improve occupant protection ratings.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/renault-twingo-2026-jb20260903_3631.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Renault Defends City Car Body Structure Following Euro NCAP Crash Test Results",
-      "url": "https://www.motor1.com/news/819042/renault-twingo-crash-test-two-stars/",
-      "summary": "Renault responds to the two-star rating by emphasizing that the vehicle's body structure meets rigorous baseline safety standards for its segment. The discussion centers on structural integrity versus active safety technology integration.",
-      "image_url": "https://cdn.motor1.com/images/mgl/KbZK8Q/s3/renault-twingo-two-star-euro-ncap-crash-test-rating.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Polestar 4 Chassis Architecture and Retuned Suspension Integration Evaluated",
-      "url": "https://www.autocar.co.uk/car-review/polestar/4-suv",
-      "summary": "The Polestar 4 undergoes comprehensive chassis tuning to optimize ride dynamics and structural rigidity for its heavy battery-electric platform. Engineers have refined the suspension hardpoints and lower body architecture to manage increased vehicle mass.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/polestar-4-review-2026-154.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Scout Develops Structural Range Extender Patents for High-Voltage Battery Failures",
-      "url": "https://www.caranddriver.com/news/a74682046/scout-range-extender-emergency-operation-patent/",
-      "summary": "New engineering patents from Scout outline alternative operating modes and thermal management protections for series-hybrid battery enclosures. The designs focus on maintaining structural and electrical safety during critical powertrain failures.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/e3de5992-77d6-4fed-818e-45e96407b4af.png",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Top 5 Global EV Battery Manufacturers Focus on Advanced Structural Cell-to-Pack Integration",
-      "url": "https://www.automotive-iq.com/electrics-electronics/articles/top-5-electric-vehicle-battery-manufacturers-in-the-world?utm_medium=RSS",
-      "summary": "An analysis of leading battery manufacturers highlights the shift toward structural battery packs that double as vehicle load-bearing elements. Cell-to-pack and cell-to-chassis designs are transforming skateboard platform rigidity and torsional stiffness.",
-      "image_url": "digital-twin-automotive.png",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Automotive IQ Conference 2026 Spotlights Next-Gen Lightweight Materials and Chassis Systems",
-      "url": "https://www.automotive-iq.com/autonomous-drive/articles/automotive-events-2026-upcoming-car-industry-conferences-from-automotive-iq?utm_medium=RSS",
-      "summary": "Upcoming 2026 industry events will focus heavily on advanced body shop automation, UHSS stamping techniques, and multi-material chassis architectures. Structural engineers will discuss innovations in joining technologies and crash energy management.",
-      "image_url": "tata-sierra-ev.jpg",
+      "summary": "Euro NCAP assessment of the Renault Twingo demonstrated high-tier structural crash protection of the passenger cell, though overall ratings were impacted by active safety system omissions on base trims. The BIW geometry successfully maintained cabin integrity during rigorous deformation testing.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-twingo-2026-jb20260903_3631.jpg",
       "category": "Structural Engineering"
     }
   ]
