@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Polestar 4 Architecture Receives Comprehensive Chassis Retuning for Enhanced Structural Dynamics",
-      "url": "https://www.autocar.co.uk/car-review/polestar-4/4-suv",
-      "summary": "The Polestar 4 SUV receives significant updates to its lower body architecture and chassis tuning to optimize rigidity and handling. These structural refinements target improved torsional stiffness and suspension hardpoint stability under dynamic cornering loads.",
+      "title": "Renault Twingo Crash Performance Evaluated Under Euro NCAP Structural Protocols",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/did-renault-twingo-get-raw-deal-euro-ncap-testing",
+      "summary": "Euro NCAP crash testing highlights the structural deformation and safety system limitations of the new electric city car. Engineers must balance mass constraints with crashworthiness demands to improve occupant protection ratings.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/renault-twingo-2026-jb20260903_3631.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Renault Defends City Car Body Structure Following Euro NCAP Crash Test Results",
+      "url": "https://www.motor1.com/news/819042/renault-twingo-crash-test-two-stars/",
+      "summary": "Renault responds to the two-star rating by emphasizing that the vehicle's body structure meets rigorous baseline safety standards for its segment. The discussion centers on structural integrity versus active safety technology integration.",
+      "image_url": "https://cdn.motor1.com/images/mgl/KbZK8Q/s3/renault-twingo-two-star-euro-ncap-crash-test-rating.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Polestar 4 Chassis Architecture and Retuned Suspension Integration Evaluated",
+      "url": "https://www.autocar.co.uk/car-review/polestar/4-suv",
+      "summary": "The Polestar 4 undergoes comprehensive chassis tuning to optimize ride dynamics and structural rigidity for its heavy battery-electric platform. Engineers have refined the suspension hardpoints and lower body architecture to manage increased vehicle mass.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/polestar-4-review-2026-154.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Rivian R2 Premium Introduces Scalable EV Skateboard Architecture with High-Capacity Battery Integration",
-      "url": "https://www.motor1.com/news/818956/rivian-r2-premium-price/",
-      "summary": "Rivian expands its scalable EV platform strategy with the R2 Premium, utilizing a dedicated skateboard chassis architecture. The structural battery enclosure acts as a primary load-bearing member, maximizing torsional rigidity and crash energy absorption.",
-      "image_url": "https://cdn.motor1.com/images/mgl/9mWJZX/s3/2027-rivian-r2-premium.jpg",
+      "title": "Scout Develops Structural Range Extender Patents for High-Voltage Battery Failures",
+      "url": "https://www.caranddriver.com/news/a74682046/scout-range-extender-emergency-operation-patent/",
+      "summary": "New engineering patents from Scout outline alternative operating modes and thermal management protections for series-hybrid battery enclosures. The designs focus on maintaining structural and electrical safety during critical powertrain failures.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/e3de5992-77d6-4fed-818e-45e96407b4af.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Rivian R2 Platform Architecture Leverages Structural Enclosures for Enhanced Torsional Rigidity",
-      "url": "https://www.caranddriver.com/news/a74713162/2027-rivian-r2-premium-revealed/",
-      "summary": "The Rivian R2 variant utilizes a dedicated skateboard chassis design featuring an integrated structural battery pack. This integration enhances the vehicle's overall monocoque stiffness and optimizes occupant protection during side-impact crash scenarios.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/da22ef3e-5d2c-4abc-a873-270850a18376.jpg",
+      "title": "Top 5 Global EV Battery Manufacturers Focus on Advanced Structural Cell-to-Pack Integration",
+      "url": "https://www.automotive-iq.com/electrics-electronics/articles/top-5-electric-vehicle-battery-manufacturers-in-the-world?utm_medium=RSS",
+      "summary": "An analysis of leading battery manufacturers highlights the shift toward structural battery packs that double as vehicle load-bearing elements. Cell-to-pack and cell-to-chassis designs are transforming skateboard platform rigidity and torsional stiffness.",
+      "image_url": "digital-twin-automotive.png",
       "category": "Structural Engineering"
     },
     {
-      "title": "Stellantis Pauses North American Manufacturing Lines for Advanced Body Shop Re-Tooling",
-      "url": "https://www.caranddriver.com/news/a74708775/stellantis-idling-north-american-production/",
-      "summary": "Stellantis implements an enterprise-wide production pause across North American facilities to optimize manufacturing efficiency. The shutdown allows plants to upgrade stamping lines and body shop automation for upcoming structural platforms.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2025-ram-1500-big-horn-crew-cab-154-67d9a19d78949.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Maruti Implements Strategic Manufacturing Cost Adjustments Across Stamping and Assembly Lines",
-      "url": "https://www.rushlane.com/maruti-2027-price-hike-up-to-rs-30000-announced-details-12563510.html",
-      "summary": "Maruti announces forthcoming price adjustments driven by continuous increases in raw material and stamping input costs. The economic adjustments reflect rising expenditures in high-strength steel sourcing and press shop operations.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "BMW i3 Touring Patent Reveals Dedicated Electric Architecture and Advanced Crash Loadpaths",
-      "url": "https://www.motor1.com/news/818995/bmw-i3-touring-design-revealed/",
-      "summary": "Newly surfaced patent filings for the upcoming BMW i3 Touring outline a specialized electric vehicle platform structure. The body architecture features optimized front-end crush zones and reinforced longitudinal members designed to house high-voltage battery modules safely.",
-      "image_url": "https://cdn.motor1.com/images/mgl/lEGmXO/s3/the-new-bmw-i3.jpg",
+      "title": "Automotive IQ Conference 2026 Spotlights Next-Gen Lightweight Materials and Chassis Systems",
+      "url": "https://www.automotive-iq.com/autonomous-drive/articles/automotive-events-2026-upcoming-car-industry-conferences-from-automotive-iq?utm_medium=RSS",
+      "summary": "Upcoming 2026 industry events will focus heavily on advanced body shop automation, UHSS stamping techniques, and multi-material chassis architectures. Structural engineers will discuss innovations in joining technologies and crash energy management.",
+      "image_url": "tata-sierra-ev.jpg",
       "category": "Structural Engineering"
     }
   ]
