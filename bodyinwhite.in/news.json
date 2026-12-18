@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "BYD Denza Z Achieves N\u00fcrburgring EV Record Utilizing Integrated Safety Roll Cage",
-      "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
-      "summary": "The Denza Z Racing shattered the N\u00fcrburgring EV benchmark, relying on a precision-welded safety roll cage that significantly enhances torsional rigidity and structural integrity under extreme lateral loads. This deployment underscores the vital intersection of cabin safety structures and high-performance chassis dynamics.",
-      "image_url": "https://cdn.motor1.com/images/mgl/Mk6AZN/s3/byd-denza-z-sets-nurburgring-record.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Peugeot Commences Engineering on Tri-Motor Space-Frame Hyper-Hatch",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/peugeot-plans-make-805bhp-e-t16-production-reality",
-      "summary": "Peugeot has initiated structural design work for a dedicated space-frame chassis to house its high-output tri-motor electric powertrain. The bespoke tubular architecture is engineered to manage extreme torsional forces and optimize lightweight load paths for the 805-bhp e-T16.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/matthowell_e-t16_015.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "ANCAP Crash Testing Exposes Severe Structural Deficiencies in Recent Truck and SUV Evaluations",
+      "title": "ANCAP Crash Testing Exposes Structural Failures in Commercial Trucks and SUVs",
       "url": "https://www.motor1.com/news/819174/three-vehicles-zero-stars-ancap-crash-test/",
-      "summary": "Recent ANCAP crash evaluations revealed critical cabin deformation and poor energy management in multiple truck and SUV models, resulting in zero-star safety ratings. These failures highlight deficiencies in primary load-bearing path dissipation and crashworthiness compliance during high-speed frontal and side impacts.",
+      "summary": "Recent ANCAP crash evaluations reveal severe structural deficiencies in multiple truck and SUV models, resulting in zero-star safety ratings. The failures highlight critical vulnerabilities in cabin deformation resistance and occupant load paths during high-speed frontal and side impacts.",
       "image_url": "https://cdn.motor1.com/images/mgl/nA8vwk/s3/foton-tunland-gets-zero-star-rating-in-ancap-crash-test.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Audi Confirms US-Bound Rugged SUV Leveraging Body-on-Frame Scout Platform Architecture",
-      "url": "https://www.motor1.com/news/819243/audi-rugged-suv-scout-platform/",
-      "summary": "Audi's upcoming rugged US-bound SUV will utilize a heavy-duty body-on-frame architecture shared with Scout Motors. This robust structural foundation is specifically designed to handle high torsional articulation and severe off-road bending moments.",
-      "image_url": "safety-benchmark.jpg",
+      "title": "Carbon Fiber Lotus Esprit Restomod Enters Full Scale Production",
+      "url": "https://www.motor1.com/news/819351/encor-series-1-black-gold/",
+      "summary": "The Encor Series 1 transitions to production, showcasing an advanced all-carbon-fiber composite body shell mated to a classic V8 donor chassis. This engineering approach achieves significant mass reduction while maintaining torsional rigidity across the custom monocoque structure.",
+      "image_url": "https://cdn.motor1.com/images/mgl/ko8MPP/s3/encor-series-1-lotus-esprit-v8-restomod.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Porsche Converts 911 GT3 Cup Chassis with 75 Motorsport-Grade Modifications",
-      "url": "https://www.motor1.com/news/819194/porsche-911-gt3-cup-rally/",
-      "summary": "Prospeed Competition has comprehensively re-engineered the Porsche 911 GT3 Cup monocoque chassis, introducing 75 structural and reinforcement modifications for grueling rally stages. The updates focus on localized subframe stiffening, underbody protection plates, and specialized roll-cage tie-ins.",
-      "image_url": "https://cdn.motor1.com/images/mgl/VzbwKB/s3/porsche-911-gt3-cup-with-rally-gt-kit.jpg",
+      "title": "Petroyle Develops Lightweight Tubular Chassis for BMW M3 GTR Tribute",
+      "url": "https://www.motor1.com/news/819344/petroyle-p3r-bmw-m3-gtr/",
+      "summary": "Engineering firm Petroyle aims for an aggressive 1,200 kg target weight for its P3R build, utilizing motorsport-derived chassis reinforcement and a high-strength steel spaceframe layout. The chassis design integrates an S65 V8 engine while optimizing load distribution and structural stiffness for track performance.",
+      "image_url": "https://cdn.motor1.com/images/mgl/YAbeyv/s3/petroyle-p3r-bmw-m3-gtr-tribute-teaser.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Euro NCAP Evaluates Renault Twingo Structural Crashworthiness and ADAS Integration",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/did-renault-twingo-get-raw-deal-euro-ncap-testing",
-      "summary": "Euro NCAP assessment of the Renault Twingo demonstrated high-tier structural crash protection of the passenger cell, though overall ratings were impacted by active safety system omissions on base trims. The BIW geometry successfully maintained cabin integrity during rigorous deformation testing.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-twingo-2026-jb20260903_3631.jpg",
+      "title": "Hyundai Previews Front-Engine Rear-Drive GT Platform for Motorsport",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/hyundai-previews-project-n-bespoke-gt-customer-race-car",
+      "summary": "Hyundai has unveiled engineering plans for a dedicated customer GT racing platform featuring a front-engine, rear-wheel-drive architecture. The chassis architecture incorporates near-production structural bonding and advanced lightweight materials tailored for extreme torsional rigidity under racing loads.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/image_hyundai_n_announces_new_purpose-built_race_car_for_entry_level_customer_gt_racing.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Audi Confirms Rugged SUV Development Utilizing Scout EV Scalable Architecture",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/official-audi-build-rugged-defender-rival-scout-platform",
+      "summary": "Audi will leverage the dedicated body-on-frame electric platform from Scout Motors to underpin its upcoming high-end off-road SUV. The underlying EV architecture is specifically engineered to handle high battery-pack torsional loads while offering robust structural enclosures for severe off-road articulation.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/audi-scout-render-2026-web.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Mahindra Teases INGLO-Based Beacon Electric SUV Flagship Architecture",
+      "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html",
+      "summary": "Mahindra has previewed its upcoming Beacon electric SUV flagship, which is built upon the dedicated INGLO skateboard architecture. The platform features an integrated battery structural enclosure designed to maximize cabin space while meeting stringent crash deformation standards.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-electric-suv-teased.jpg",
       "category": "Structural Engineering"
     }
   ]
