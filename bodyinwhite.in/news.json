@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "ANCAP Crash Testing Exposes Structural Failures in Commercial Trucks and SUVs",
+      "title": "ANCAP Structural Crash Test Failures Reveal Deficiencies in Modern Body Deformation and Occupant Protection",
       "url": "https://www.motor1.com/news/819174/three-vehicles-zero-stars-ancap-crash-test/",
-      "summary": "Recent ANCAP crash evaluations reveal severe structural deficiencies in multiple truck and SUV models, resulting in zero-star safety ratings. The failures highlight critical vulnerabilities in cabin deformation resistance and occupant load paths during high-speed frontal and side impacts.",
+      "summary": "Recent ANCAP crash testing highlights severe structural deformation and compromised occupant cell integrity in multiple new SUV and truck platforms. The results underscore critical shortcomings in load path management, energy absorption, and structural safety margins under standardized impact protocols.",
       "image_url": "https://cdn.motor1.com/images/mgl/nA8vwk/s3/foton-tunland-gets-zero-star-rating-in-ancap-crash-test.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Carbon Fiber Lotus Esprit Restomod Enters Full Scale Production",
-      "url": "https://www.motor1.com/news/819351/encor-series-1-black-gold/",
-      "summary": "The Encor Series 1 transitions to production, showcasing an advanced all-carbon-fiber composite body shell mated to a classic V8 donor chassis. This engineering approach achieves significant mass reduction while maintaining torsional rigidity across the custom monocoque structure.",
-      "image_url": "https://cdn.motor1.com/images/mgl/ko8MPP/s3/encor-series-1-lotus-esprit-v8-restomod.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Petroyle Develops Lightweight Tubular Chassis for BMW M3 GTR Tribute",
-      "url": "https://www.motor1.com/news/819344/petroyle-p3r-bmw-m3-gtr/",
-      "summary": "Engineering firm Petroyle aims for an aggressive 1,200 kg target weight for its P3R build, utilizing motorsport-derived chassis reinforcement and a high-strength steel spaceframe layout. The chassis design integrates an S65 V8 engine while optimizing load distribution and structural stiffness for track performance.",
-      "image_url": "https://cdn.motor1.com/images/mgl/YAbeyv/s3/petroyle-p3r-bmw-m3-gtr-tribute-teaser.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Hyundai Previews Front-Engine Rear-Drive GT Platform for Motorsport",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/hyundai-previews-project-n-bespoke-gt-customer-race-car",
-      "summary": "Hyundai has unveiled engineering plans for a dedicated customer GT racing platform featuring a front-engine, rear-wheel-drive architecture. The chassis architecture incorporates near-production structural bonding and advanced lightweight materials tailored for extreme torsional rigidity under racing loads.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/image_hyundai_n_announces_new_purpose-built_race_car_for_entry_level_customer_gt_racing.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Audi Confirms Rugged SUV Development Utilizing Scout EV Scalable Architecture",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/official-audi-build-rugged-defender-rival-scout-platform",
-      "summary": "Audi will leverage the dedicated body-on-frame electric platform from Scout Motors to underpin its upcoming high-end off-road SUV. The underlying EV architecture is specifically engineered to handle high battery-pack torsional loads while offering robust structural enclosures for severe off-road articulation.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/audi-scout-render-2026-web.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Mahindra Teases INGLO-Based Beacon Electric SUV Flagship Architecture",
+      "title": "Mahindra Teaches Advanced INGLO Platform Architecture for Upcoming Beacon Flagship Electric SUV",
       "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html",
-      "summary": "Mahindra has previewed its upcoming Beacon electric SUV flagship, which is built upon the dedicated INGLO skateboard architecture. The platform features an integrated battery structural enclosure designed to maximize cabin space while meeting stringent crash deformation standards.",
+      "summary": "Mahindra has previewed its flagship Beacon electric SUV, engineered around the dedicated INGLO skateboard architecture. This platform highlights advanced battery pack structural integration, optimized torsional rigidity, and tailored crash load paths designed for heavy BEVs.",
       "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-electric-suv-teased.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Volvo Restructures European and Asian Manufacturing Footprint in Strategic Joint Venture with Geely",
+      "url": "https://www.motor1.com/news/819440/volvo-geely-european-factory-deal/",
+      "summary": "Volvo's transaction involving its Ghent and Chengdu manufacturing facilities optimizes asset utilization for complex multi-brand BIW production lines. The integration allows shared advanced stamping, welding automation, and platform flexibility across global structural assembly plants.",
+      "image_url": "https://cdn.motor1.com/images/mgl/6ZO3kk/s3/volvo-ghent-production.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Maruti Suzuki Spies Sub-4m Y43 EV Prototyping Highlighting Compact Skateboard Architecture",
+      "url": "https://www.rushlane.com/maruti-y43-spied-charging-sub-4m-punch-ev-rival-12563622.html",
+      "summary": "Spy shots of the upcoming Maruti Y43 reveal the structural packaging layout for a dedicated sub-4-meter electric vehicle platform. The chassis design prioritizes underfloor battery housing protection and compact crumple zones to maximize internal cabin space within strict dimensional limits.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/upcoming-maruti-y43-electric-suv-spied-charging.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Rimac Concludes Nevera Production Cycle to Pivot Entirely Toward Hypercar Engineering and Advanced Technology",
+      "url": "https://www.motor1.com/news/819421/rimac-nevera-no-successor-planned/",
+      "summary": "Rimac's termination of Nevera production marks the end of an era for carbon fiber monocoque assembly and high-performance structural electric architecture. The company will transition its engineering resources entirely toward tier-1 powertrain development and structural components like the Bugatti Tourbillon.",
+      "image_url": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Genesis Evaluates WEC-Derived Racing V8 Powertrain and Lightweight Spaceframe Design for Magma GT",
+      "url": "https://www.caranddriver.com/news/a74746965/genesis-magma-gt-multiple-engines-including-racing-derived-v-8/",
+      "summary": "Genesis is exploring high-performance structural configurations for its upcoming Magma GT flagship, leveraging motorsport-derived powertrains. Integrating a heavy racing V8 requires meticulous chassis balancing, specialized subframe mounting, and enhanced torsional bracing.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/9001ad21-fa86-4cfe-95cb-e56a61901927.jpg",
       "category": "Structural Engineering"
     }
   ]
