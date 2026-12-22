@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Aston Martin AMR Dreadnought Structural Dakar Off-Road Architecture",
-      "url": "https://www.motor1.com/news/819594/aston-martin-dreadnought-dakar-specs/",
-      "summary": "This specialized Dakar racer integrates heavy-duty structural roll-cage reinforcements and custom chassis hardening to withstand extreme off-road shock loads. The body-in-white modifications feature bespoke subframes and protective plating designed for severe structural survival under racing impacts.",
-      "image_url": "https://cdn.motor1.com/images/mgl/BX1bvR/s3/aston-martin-amr-dreadnought.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Porsche 911 GT3 Cup Structural Rally Kit and Suspension Hardpoints",
-      "url": "https://www.caranddriver.com/news/a74750431/porsche-911-gt3-cup-rally-gt-kit-details/",
-      "summary": "Engineered with a modified suspension geometry and reinforced mounting hardpoints, this gravel-stage conversion alters load paths across the chassis. The structural integration includes specialized underbody protection and a redesigned roll-cage to manage high-frequency cyclic impact loads.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/5a7b12a7-62a6-4a4a-b0b7-96c9143a5173.jpeg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "ZF Select eDrive Lightweight Motor Platform Architecture",
-      "url": "https://www.autocar.co.uk/car-news/technology/how-zf%E2%80%99s-30000rpm-ev-motor-25-smaller-and-lighter",
-      "summary": "ZF's advanced electric propulsion platform utilizes high-rpm motor technology to achieve a 25 percent reduction in overall mass and volume. This compact powertrain integration eases packaging constraints within the chassis subframe and optimizes structural weight distribution for EV architectures.",
+      "title": "High-RPM Powertrain Integration: ZF's Lightweight 30,000rpm EV Motor",
+      "url": "https://www.autocar.co.uk/car-news/technology/how-zf%E2%80%99s-30000rpm-ev-motor-fewer-smaller-lighter",
+      "summary": "ZF's advanced Select eDrive platform introduces ultra-high RPM electric motors that drastically reduce overall powertrain mass and packaging volume by 25%. This compact motor geometry enables superior thermal and spatial integration within modern skateboard chassis architectures.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/download_0.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Volvo 850 Super Touring Spaceframe and Roll-Cage Reinforcement",
-      "url": "https://www.caranddriver.com/news/a74753723/volvo-850-super-touring-greatest-station-wagon-for-sale/",
-      "summary": "A historical masterclass in touring car body modification, featuring an extensively welded multi-point steel roll-cage integrated directly into the unibody shell. This structural setup drastically enhances torsional rigidity and occupant protection under high lateral cornering loads.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/b65f89b8-ec3b-4f90-8aa2-7717f84883ff.png",
+      "title": "Custom Structural Modification and Bodywork: Nissan Z Ariya Face Transplant",
+      "url": "https://www.caranddriver.com/news/a74773199/nissan-ariya-faced-z-college-students/",
+      "summary": "Engineering students executed complex custom bodywork transformations, incorporating intricate structural welding and sheet metal fabrication. The project demonstrates advanced fabrication techniques and customized fascia integration onto an existing monocoque frame.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/9abfb15d-77f2-46d6-9c4e-2185e8c20803.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Audi Q9 Three-Row Monocoque Platform and Structural Crash Management",
-      "url": "https://www.caranddriver.com/reviews/a74698890/2027-audi-q9-test/",
-      "summary": "Audi's flagship luxury SUV utilizes a rigid mixed-material monocoque architecture designed to manage impact energy across extensive load-bearing paths. The body structure incorporates hot-stamped ultra-high-strength steels to maintain passenger compartment integrity for a large three-row footprint.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/d280936c-a40e-4d53-b446-bb6b3d71de5d.jpg",
+      "title": "Skateboard Platform Architecture: Slate Electric Truck Bare-Essentials Production",
+      "url": "https://www.caranddriver.com/news/a74771535/slate-truck-production-begins/",
+      "summary": "Slate initiates production of its ultra-minimalist electric truck platform, emphasizing a stripped-down structural chassis layout to minimize vehicle mass. The simplified frame design optimizes load paths while reducing manufacturing complexity and cost for commercial EV applications.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/8e7821fc-8169-419a-b7f5-d9d29b8f1662.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Mazda Spirit Racing Hot Hatch Chassis and Body Stiffening Prototype",
-      "url": "https://www.caranddriver.com/news/a74760775/mazda-spirit-racing-3-off-road-cx-5-tokyo-auto-salon/",
-      "summary": "This performance hatchback prototype focuses on chassis dynamics through targeted body stiffening and localized reinforcement of suspension attachment points. Structural engineering adjustments are optimized to improve torsional stiffness and handle increased dynamic chassis forces.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/d428031c-ddf0-4adf-b14b-4120014108ec.jpg",
+      "title": "Chassis Reinforcement and Suspension Integration: 2027 Subaru Forester Wilderness Hybrid",
+      "url": "https://www.caranddriver.com/reviews/a74415349/2027-subaru-forester-wilderness-hybrid-drive/",
+      "summary": "The Wilderness Hybrid variant incorporates reinforced suspension hardpoints and specialized subframe protection to handle increased off-load torsional stresses. The structural layout successfully integrates a heavy hybrid battery pack without compromising occupant crash protection zones.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0000b43f-766f-4ad4-b0fb-0cd0520dbf54.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Carbon-Fiber Monocoque Lifecycle: Conclusion of Rimac Nevera Hypercar Production",
+      "url": "https://www.caranddriver.com/news/a74774574/rimac-nevera-electric-hypercar-end-production/",
+      "summary": "Rimac concludes the production run of its carbon-fiber monocoque hypercar after building 71 units. The pioneering carbon composite structure set benchmarks for torsional rigidity and occupant safety under high-speed crash deformation scenarios.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/rimac-nevera-high-res-21-1660738839.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Dacia Striker High-Riding Estate: Monocoque Layout and Packaging Efficiency",
+      "url": "https://www.carsuk.net/dacia-striker-is-a-budget-alternative-to-the-skoda-octavia-estate-with-prices-from-25k/",
+      "summary": "The Dacia Striker utilizes a high-riding estate monocoque architecture designed to maximize interior volume and structural load distribution. Its optimized floorpan stamping and chassis reinforcements balance cost-effective manufacturing with stringent collision safety standards.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Dacia-Striker-UK-Price-Front-W-590x363.webp",
       "category": "Structural Engineering"
     }
   ]
