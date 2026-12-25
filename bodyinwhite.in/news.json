@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "NHTSA Evaluates Pedestrian Impact Criteria for Advanced Emergency Braking Test Procedures",
-      "url": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/",
-      "summary": "Proposed updates to FMVSS No. 127 evaluate structural and bumper contact criteria during automated emergency braking tests. Engineering standards are being refined to balance real-world pedestrian protection with strict lab-based test boundaries.",
-      "image_url": "https://cdn.motor1.com/images/mgl/BX1b7w/s3/automatic-emergency-braking-testing.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Audi Validates Level 4 Autonomous Architecture Under High-Speed Autobahn Testing",
-      "url": "https://www.motor1.com/news/819979/audi-level-4-autobahn-testing/",
-      "summary": "Audi and Cariad receive regulatory approval to validate Level 4 autonomous driving systems at velocities up to 130 km/h. This testing phase stresses vehicle-level electronic architecture redundancy and fail-safe structural transition protocols.",
-      "image_url": "WATT-EV-Donut-Lab-Lightweight-Aluminium-Torqu.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Manthey Performance Aerodynamic and Chassis Kit Enhances Porsche 911 GT3 RS Structural Load Capacities",
+      "title": "Manthey Structural Aero Upgrades Enhance Porsche 911 GT3 RS Track Dynamics",
       "url": "https://www.autocar.co.uk/car-news/new-cars/%C2%A3100k-manthey-kit-worth-it-we-find-out-just-how-much-faster-it-makes-911-gt3-rs",
-      "summary": "Manthey's track-focused upgrade package introduces aggressive aerodynamic downforce elements that significantly increase structural loads on chassis hardpoints and suspension mounts. The engineering refinement optimizes high-speed torsional rigidity and handling precision.",
+      "summary": "Manthey introduces aggressive aerodynamic downforce enhancements and structural carbon-fiber reinforced components for the Porsche 911 GT3 RS. These additions significantly alter the chassis load distribution and high-speed cornering stability under extreme track conditions.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/2-porsche-911-gt3-rs-mr-silverstone-2025-jh-35.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Frontline MGB and Rocketeer Mazda MX-5 Restomods Push Monocoque Structural Reinforcement Limits",
+      "title": "Frontline MGB and Rocketeer MX-5 Restomod Platforms Demonstrate Advanced Chassis Reinforcement",
       "url": "https://www.autocar.co.uk/car-news/used-cars/perfection-improved-%C2%A3170k-mg-b-vs-v6-mx-5-restomod-ruckus",
-      "summary": "Specialist restomods execute extensive monocoque chassis stiffening and seam welding to safely handle significantly increased powertrain outputs. These builds showcase advanced structural integration of modern high-performance engines into classic lightweight body architectures.",
+      "summary": "UK restomod specialists tackle classic roadster body shells by integrating modern tubular structural reinforcement and bespoke subframes. These modifications drastically improve torsional rigidity to handle significantly increased powertrain output without chassis flex.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/1-frontline-mgb-vs-mazda-mx5-rocketeer-2025-jh-102.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Skoda Peaq EV Platform Spied Undergoing Structural Durability Testing in India",
-      "url": "https://www.rushlane.com/skoda-peaq-ev-spied-testing-in-india-for-the-first-time-2027-launch-12563902.html%22",
-      "summary": "The Skoda Peaq electric vehicle architecture undergoes rigorous local testing to validate battery enclosure integrity and underbody structural protection. The evaluation ensures the skateboard platform maintains crashworthiness across challenging regional road surfaces.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/skoda-peaq-spied-in-india-new-3.jpg",
+      "title": "First-Generation Porsche Cayenne Engine Conversion Requires Custom Subframe and Chassis Modification",
+      "url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+      "summary": "Integrating a Chevy small-block V8 into a first-gen Porsche Cayenne demands bespoke engine mount fabrication and chassis subframe redesign. Structural clearance modifications must maintain the vehicle's original front-impact crumple zones and load paths.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/78779854-0cf6-459e-a1d7-56e64a557fff.jpeg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Next-Generation Tata Nexon Spied Integrating Advanced Digital Cockpit Layout into Upper BIW Cowl Structure",
-      "url": "https://www.rushlane.com/2027-tata-nexon-spied-with-larger-tft-cluster-12-3-likely-12563896.html",
-      "summary": "Spy shots of the upcoming Tata Nexon reveal a revised instrument panel layout requiring structural modifications to the cross-car beam and upper dashboard armature. These interior updates demand precise packaging adjustments within the body-in-white front-end assembly.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-tata-nexon-next-gen-larger-tft-cluster-spied-1.jpg",
+      "title": "Mercedes-AMG C 53 Electric Architecture Implements Rigid Battery Pack Structural Integration",
+      "url": "https://www.carsuk.net/new-electric-mercedes-amg-c-53-comes-with-a-whopping-671bhp-sometimes/",
+      "summary": "The new electric Mercedes-AMG C 53 utilizes a dedicated EV platform where the high-voltage battery housing acts as a primary load-bearing structural member. This cell-to-pack integration enhances torsional stiffness and optimizes the center of gravity for high-performance driving dynamics.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Mercedes-AMG-C53-2027-Front-W-590x338.webp",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Next-Generation Electric Mercedes C-Class Employs Dedicated Skateboard Chassis Architecture",
+      "url": "https://www.autocar.co.uk/car-review/mercedes-benz/c-class-electric",
+      "summary": "Transitioning to a dedicated electric vehicle platform allows the Mercedes C-Class Electric to adopt an optimized skateboard chassis layout. The architecture features extensive use of extruded aluminum and hot-formed boron steels to protect the central battery compartment during side-impact events.",
+      "image_url": "digital-twin-automotive.png",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Volvo Safety Research Analyzes Cabin Ergonomics and Driver Interaction Within Structural Safety Frameworks",
+      "url": "https://www.autocar.co.uk/car-news/technology/do-car-touchscreens-distract-drivers-data-claims-not",
+      "summary": "Volvo evaluates human-machine interface design within the context of active vehicle safety and structural collision avoidance systems. Comprehensive driver distraction data helps engineers balance interior digitalization with crash mitigation protocols.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/140901_1_5_0.jpg",
       "category": "Structural Engineering"
     }
   ]
