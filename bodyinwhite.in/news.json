@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Manthey Structural Aero Upgrades Enhance Porsche 911 GT3 RS Track Dynamics",
+      "title": "Optimizing Suspension Hardpoints and Subframe Stiffness in the Manthey-Kit Porsche 911 GT3 RS",
       "url": "https://www.autocar.co.uk/car-news/new-cars/%C2%A3100k-manthey-kit-worth-it-we-find-out-just-how-much-faster-it-makes-911-gt3-rs",
-      "summary": "Manthey introduces aggressive aerodynamic downforce enhancements and structural carbon-fiber reinforced components for the Porsche 911 GT3 RS. These additions significantly alter the chassis load distribution and high-speed cornering stability under extreme track conditions.",
+      "summary": "Manthey's performance package pushes the Porsche 911 GT3 RS chassis to its absolute limits at Silverstone. The modifications demand exceptional torsional rigidity and precise tuning of suspension hardpoints to handle extreme aerodynamic downforce and cornering loads.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/2-porsche-911-gt3-rs-mr-silverstone-2025-jh-35.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Frontline MGB and Rocketeer MX-5 Restomod Platforms Demonstrate Advanced Chassis Reinforcement",
-      "url": "https://www.autocar.co.uk/car-news/used-cars/perfection-improved-%C2%A3170k-mg-b-vs-v6-mx-5-restomod-ruckus",
-      "summary": "UK restomod specialists tackle classic roadster body shells by integrating modern tubular structural reinforcement and bespoke subframes. These modifications drastically improve torsional rigidity to handle significantly increased powertrain output without chassis flex.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/1-frontline-mgb-vs-mazda-mx5-rocketeer-2025-jh-102.jpg",
+      "title": "Chassis Dynamics and Hybrid Powertrain Integration in the C8 Corvette E-Ray",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/stealth-mode-loch-ewe-634bhp-corvette-hybrid-faces-scotland",
+      "summary": "Integrating an electric front-axle drive module into the mid-engine C8 platform required substantial structural reinforcement of the aluminum spaceframe. The chassis balances additional battery mass while maintaining optimal weight distribution and torsional stiffness.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/chevrolet-corvette-e-ray-scotland-2025-jh-b-1.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "First-Generation Porsche Cayenne Engine Conversion Requires Custom Subframe and Chassis Modification",
-      "url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
-      "summary": "Integrating a Chevy small-block V8 into a first-gen Porsche Cayenne demands bespoke engine mount fabrication and chassis subframe redesign. Structural clearance modifications must maintain the vehicle's original front-impact crumple zones and load paths.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/78779854-0cf6-459e-a1d7-56e64a557fff.jpeg",
+      "title": "Body-in-White Architectural Adjustments for the Mercedes-Benz C-Class Electric",
+      "url": "https://www.autocar.co.uk/car-review/mercedes-benz/c-class-electric",
+      "summary": "The dedicated electric architecture modifies the traditional C-Class footprint, featuring an enlarged underfloor housing designed to protect the high-voltage battery. This monocoque structure utilizes advanced hot-formed steels and aluminum crash structures to meet stringent safety benchmarks.",
+      "image_url": "Lightweight-Materials.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Mercedes-AMG C 53 Electric Architecture Implements Rigid Battery Pack Structural Integration",
-      "url": "https://www.carsuk.net/new-electric-mercedes-amg-c-53-comes-with-a-whopping-671bhp-sometimes/",
-      "summary": "The new electric Mercedes-AMG C 53 utilizes a dedicated EV platform where the high-voltage battery housing acts as a primary load-bearing structural member. This cell-to-pack integration enhances torsional stiffness and optimizes the center of gravity for high-performance driving dynamics.",
+      "title": "Battery Pack Structural Enclosure Design in the Volvo XC60 Long Range PHEV",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/new-volvo-xc60-long-range-costs-from-53965",
+      "summary": "The updated platform layout integrates hybrid powertrain components without compromising passenger cell integrity. Engineers optimized the floorpan and central tunnel structures to ensure high torsional rigidity and superior crash energy management.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Volvo-XC60-Long-Range-Front-W-590x303.webp",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Skateboard Platform Integration and Powertrain Layout in the Electric Mercedes-AMG C 53",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/new-electric-mercedes-amg-c-53-comes-with-a-whopping-671bhp-sometimes",
+      "summary": "High-performance electric integration demands robust subframes and reinforced motor mounting points to manage 671 horsepower. The structural chassis layout relies on advanced multi-material joining techniques to handle immense torque loads while preserving passenger safety cell performance.",
       "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Mercedes-AMG-C53-2027-Front-W-590x338.webp",
       "category": "Structural Engineering"
     },
     {
-      "title": "Next-Generation Electric Mercedes C-Class Employs Dedicated Skateboard Chassis Architecture",
-      "url": "https://www.autocar.co.uk/car-review/mercedes-benz/c-class-electric",
-      "summary": "Transitioning to a dedicated electric vehicle platform allows the Mercedes C-Class Electric to adopt an optimized skateboard chassis layout. The architecture features extensive use of extruded aluminum and hot-formed boron steels to protect the central battery compartment during side-impact events.",
-      "image_url": "digital-twin-automotive.png",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Volvo Safety Research Analyzes Cabin Ergonomics and Driver Interaction Within Structural Safety Frameworks",
-      "url": "https://www.autocar.co.uk/car-news/technology/do-car-touchscreens-distract-drivers-data-claims-not",
-      "summary": "Volvo evaluates human-machine interface design within the context of active vehicle safety and structural collision avoidance systems. Comprehensive driver distraction data helps engineers balance interior digitalization with crash mitigation protocols.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/140901_1_5_0.jpg",
+      "title": "Platform Architecture and Body Structure Adaptation in the Skoda Kodiaq vRS PHEV",
+      "url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Skoda-Kodiaq-vRS-iV-PHEV-W-590x302.webp",
+      "summary": "Adapting the MQB platform for a high-output plug-in hybrid powertrain requires strategic reinforcement of the rear structural rails and floor members. These modifications accommodate the heavier battery pack while ensuring the body structure maintains exceptional crashworthiness.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Skoda-Kodiaq-vRS-iV-PHEV-W-590x302.webp",
       "category": "Structural Engineering"
     }
   ]
