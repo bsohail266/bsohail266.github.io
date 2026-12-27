@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Optimizing Suspension Hardpoints and Subframe Stiffness in the Manthey-Kit Porsche 911 GT3 RS",
+      "title": "Carbon-Fiber Intensive Body Architecture of the Ford Mustang GTD",
+      "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+      "summary": "The high-performance Mustang GTD utilizes an extensive amount of exposed carbon fiber composite panels and structural elements to minimize vehicle mass and lower the center of gravity. This material choice highlights advanced lightweight exterior design paired with high-strength chassis components.",
+      "image_url": "https://cdn.motor1.com/images/mgl/ZnlRXz/s3/gordon-ramsay-mustang-gtd.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Advanced Aerodynamics and Lightweight Bodywork of the Paddon Subaru WRC Tribute",
+      "url": "https://www.motor1.com/news/820051/hayden-paddon-impreza-wrc-tribute/",
+      "summary": "Paddon Racing Group re-engineered a standard chassis into a specialized WRC tribute featuring 22B-inspired widebody structures and optimized composite bodywork. The structural modification enhances rigidity while replicating legendary rally-spec aerodynamics and body proportions.",
+      "image_url": "https://cdn.motor1.com/images/mgl/0epAJ3/s3/paddon-racing-subaru-wrx-sti-replica.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Manthey Performance Aerodynamic Kit and Chassis Upgrades for the Porsche 911 GT3 RS",
       "url": "https://www.autocar.co.uk/car-news/new-cars/%C2%A3100k-manthey-kit-worth-it-we-find-out-just-how-much-faster-it-makes-911-gt3-rs",
-      "summary": "Manthey's performance package pushes the Porsche 911 GT3 RS chassis to its absolute limits at Silverstone. The modifications demand exceptional torsional rigidity and precise tuning of suspension hardpoints to handle extreme aerodynamic downforce and cornering loads.",
+      "summary": "The Manthey kit integrates extreme aerodynamic carbon fiber appendages, optimized dive planes, and a massive rear wing assembly to drastically increase downforce. These body-mounted aerodynamic enhancements require rigorous structural reinforcement of the chassis attachment points to handle immense high-speed loads.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/2-porsche-911-gt3-rs-mr-silverstone-2025-jh-35.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Chassis Dynamics and Hybrid Powertrain Integration in the C8 Corvette E-Ray",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/stealth-mode-loch-ewe-634bhp-corvette-hybrid-faces-scotland",
-      "summary": "Integrating an electric front-axle drive module into the mid-engine C8 platform required substantial structural reinforcement of the aluminum spaceframe. The chassis balances additional battery mass while maintaining optimal weight distribution and torsional stiffness.",
-      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/chevrolet-corvette-e-ray-scotland-2025-jh-b-1.jpg",
+      "title": "Skateboard Platform Integration in the New JSW Combat PHEV",
+      "url": "https://www.rushlane.com/jsw-combat-review-has-jsw-got-its-first-suv-right-12563924.html",
+      "summary": "The JSW Combat utilizes a plug-in hybrid electric architecture with dedicated battery structural enclosure integration within the floorpan. This platform design provides optimal torsional rigidity and protects high-voltage cells during side-impact crash scenarios.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-review-cover.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Body-in-White Architectural Adjustments for the Mercedes-Benz C-Class Electric",
-      "url": "https://www.autocar.co.uk/car-review/mercedes-benz/c-class-electric",
-      "summary": "The dedicated electric architecture modifies the traditional C-Class footprint, featuring an enlarged underfloor housing designed to protect the high-voltage battery. This monocoque structure utilizes advanced hot-formed steels and aluminum crash structures to meet stringent safety benchmarks.",
-      "image_url": "Lightweight-Materials.jpg",
+      "title": "Chassis Rigidity and Structural Integration of the Mahindra SixthSense Drive EV Platform",
+      "url": "https://www.rushlane.com/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-12564021.html",
+      "summary": "Mahindra's dedicated EV architecture pairs advanced sensor suites with a stiff structural subframe designed to isolate high-frequency road inputs. The vehicle body structure absorbs dynamic suspension loads while maintaining high torsional stiffness across uneven road surfaces.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-automatic-pothole.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Battery Pack Structural Enclosure Design in the Volvo XC60 Long Range PHEV",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/new-volvo-xc60-long-range-costs-from-53965",
-      "summary": "The updated platform layout integrates hybrid powertrain components without compromising passenger cell integrity. Engineers optimized the floorpan and central tunnel structures to ensure high torsional rigidity and superior crash energy management.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Volvo-XC60-Long-Range-Front-W-590x303.webp",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Skateboard Platform Integration and Powertrain Layout in the Electric Mercedes-AMG C 53",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/new-electric-mercedes-amg-c-53-comes-with-a-whopping-671bhp-sometimes",
-      "summary": "High-performance electric integration demands robust subframes and reinforced motor mounting points to manage 671 horsepower. The structural chassis layout relies on advanced multi-material joining techniques to handle immense torque loads while preserving passenger safety cell performance.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Mercedes-AMG-C53-2027-Front-W-590x338.webp",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Platform Architecture and Body Structure Adaptation in the Skoda Kodiaq vRS PHEV",
-      "url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Skoda-Kodiaq-vRS-iV-PHEV-W-590x302.webp",
-      "summary": "Adapting the MQB platform for a high-output plug-in hybrid powertrain requires strategic reinforcement of the rear structural rails and floor members. These modifications accommodate the heavier battery pack while ensuring the body structure maintains exceptional crashworthiness.",
-      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Skoda-Kodiaq-vRS-iV-PHEV-W-590x302.webp",
+      "title": "Aftermarket Small-Block LS V8 Engine Swap Engineering for the Porsche Cayenne Unibody",
+      "url": "https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/",
+      "summary": "Installing a Chevrolet small-block V8 into a first-generation Porsche Cayenne unibody requires custom subframe modifications and engine mount fabrication. Structural modifications must safely accommodate higher torque loads without compromising the frontal crash crumple zones of the chassis.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/78779854-0cf6-459e-a1d7-56e64a557fff.jpeg",
       "category": "Structural Engineering"
     }
   ]
