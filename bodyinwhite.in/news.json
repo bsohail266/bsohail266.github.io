@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Corvette-Based Chassis Integration for Reborn Romulus Predator Supercar",
-      "url": "https://www.motor1.com/news/820203/romulus-predator-supercar-reborn-2027/",
-      "summary": "The revived Romulus Predator utilizes a robust Corvette-based structural platform designed to handle a twin-turbo V8 powertrain. This chassis architecture ensures high torsional rigidity and dynamic performance for the ultra-high-performance market.",
-      "image_url": "https://cdn.motor1.com/images/mgl/vx7X6K/s3/romulus-predator-supercar.jpg",
+      "title": "Hyundai Spies Reveal Monocoque Architecture and Structural Rigidity for New 7-Seater Flagship SUV",
+      "url": "https://www.rushlane.com/hyundai-7-seater-suv-fortuner-rival-spied-again-diesel-hybrid-likely-12564083.html",
+      "summary": "Recent spy shots of Hyundai's upcoming large SUV highlight its advanced monocoque chassis structure. Engineering evaluations indicate this body-in-white configuration is optimized to deliver superior torsional rigidity, enhanced crash safety, and refined driving dynamics compared to traditional ladder-frame rivals.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-ni1i-fortuner-rival-spied-testing-again-1.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Advanced Aerodynamic Strips and Flexible Body Panels in Latest Ferrari Patents",
-      "url": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents/",
-      "summary": "Ferrari's latest patent filings reveal innovative flexible active aerodynamic strips integrated into the body architecture. These dynamic panels alter surface geometry to manage high-speed downforce and optimize structural drag coefficients.",
-      "image_url": "https://cdn.motor1.com/images/mgl/YAbn3q/s3/ferrari-hypercar-patent-filing.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Mahindra Beacon Implements Flush Frameless Glazing and Soft-Close Door Architecture",
-      "url": "https://www.rushlane.com/mahindra-beacon-gets-soft-close-doors-frameless-windows-12564075.html",
-      "summary": "Mahindra's flagship electric SUV architecture features precision-engineered frameless windows and advanced soft-close door mechanisms. These design choices require tight body-side aperture tolerances and enhanced door seal structural integration.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-teaser-frameless-window-soft-close-doors-2.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Body-on-Frame Engineering for Hyundai Boulder Pickup and Derivative SUV Platform",
-      "url": "https://www.rushlane.com/hyundai-boulder-production-version-rendered-4-9m-suv-12564027.html",
-      "summary": "Hyundai is developing a rugged body-on-frame platform for its 4.9-meter Boulder pickup and subsequent SUV variant. This traditional architecture provides superior bending and torsional rigidity required for heavy-duty load-bearing and off-road structural durability.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-boulder-suv-rendered-before-launch.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Solid-State Battery Pack Integration and Structural Enclosure Development by Toyota",
+      "title": "Toyota Advances Solid-State Battery Integration for Next-Gen Structural Platform Architecture",
       "url": "https://www.caranddriver.com/news/a74805967/toyota-solid-state-batteries-on-track-2027-2028/",
-      "summary": "Toyota is preparing for commercial production of solid-state batteries, necessitating specialized structural battery trays and thermal management housings. Integrating these dense energy units requires advanced cell-to-pack structural design to maintain chassis crashworthiness.",
+      "summary": "Toyota has confirmed its timeline for producing advanced solid-state batteries between 2027 and 2028. This energy storage breakthrough will profoundly impact chassis integration, allowing for higher energy density packs that can be structurally tied directly into future EV floorpan architectures.",
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/3980ae79-bc0e-4760-a33a-fdbf9e70f576.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Platform Consolidation and Structural Scalability of the Chevrolet Blazer EV and Equinox EV",
-      "url": "https://www.caranddriver.com/news/a74805278/chevy-blazer-ev-not-getting-second-generation/",
-      "summary": "General Motors' shared Ultium platform approach for the Blazer EV and Equinox EV highlights the challenges of skateboard chassis scalability. Differences in market adoption emphasize the complex relationship between mass production economics and dedicated EV floorpan design.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2024-chevrolet-blazer-ev-rs-awd-269-672cd5a1bad1b.jpg",
+      "title": "Mahindra Beacon Flagship EV Employs Advanced Body Closure Engineering with Soft-Close Mechanics",
+      "url": "https://www.rushlane.com/mahindra-beacon-gets-soft-close-doors-frameless-windows-12564075.html",
+      "summary": "Mahindra's upcoming flagship electric SUV teaser confirms sophisticated body engineering features, including frameless windows and precision-engineered soft-close doors. These elements demand rigorous structural reinforcement around the door apertures and DLO (daylight opening) to maintain side-impact crashworthiness.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-teaser-frameless-window-soft-close-doors-2.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Volkswagen Revives ID. Up City EV Platform Focusing on Lightweight Packaging and Stamping Efficiency",
+      "url": "https://www.caranddriver.com/news/a74805924/volkswagen-id-up-name-announced/",
+      "summary": "Volkswagen is bringing back the iconic Up nameplate for a new compact European EV built on a specialized small-car electric platform. The vehicle relies on optimized sheet metal stamping and minimal overhangs to maximize interior volume while reducing overall body-in-white mass.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/dc1a5233-1892-419d-b023-a247c922dc2b.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Mercedes-AMG C 53 Electric Architecture Integrates High-Performance Battery Enclosures into Skateboard Chassis",
+      "url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Mercedes-AMG-C53-2027-Front-W-590x338.webp",
+      "summary": "The new electric Mercedes-AMG C 53 introduces a potent dual-motor AWD system integrated into an advanced skateboard platform. The structural battery tray acts as a primary load-bearing shear panel, significantly increasing the torsional stiffness of the vehicle's lower body structure.",
+      "image_url": "https://www.carsuk.net/www.carsuk.net/wp-content/uploads/2026/12/Mercedes-AMG-C53-2027-Front-W-590x338.webp",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Tata Safari EV Spied Uncamouflaged, Highlighting Dedicated Electric Platform Floorpan Modifications",
+      "url": "https://www.rushlane.com/tata-safari-ev-spied-during-tvc-shoot-without-camouflage-12564134.html",
+      "summary": "Undraped spy shots of the upcoming Tata Safari EV reveal the extensive structural modifications required to adapt an existing SUV architecture for a heavy underfloor battery pack. The revised floorpan architecture ensures structural load paths are maintained around the multi-link rear suspension and battery compartment.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/tata-safari-ev-tvc-shoot-before-launch-4-cover.jpg",
       "category": "Structural Engineering"
     }
   ]
