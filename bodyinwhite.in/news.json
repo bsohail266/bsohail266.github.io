@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Range Rover Rear Suspension Structural Inspection and Component Integrity",
+      "title": "Hyundai Recalls Vehicles Due to Material Irregularities and Casting Defects in Rear Lower Control Arms",
+      "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
+      "summary": "Hyundai has issued a critical suspension recall affecting models like the Palisade and Genesis GV60 after discovering material irregularities and structural flaws in cast rear lower control arms. Such component defects can severely compromise suspension load paths, fatigue life, and overall vehicle handling dynamics under high loads.",
+      "image_url": "https://cdn.motor1.com/images/mgl/koGZOB/s3/best-new-evs-2026-hyundai-ioniq-6-n.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Land Rover Initiates Structural Recall for Luxury SUVs Targeting Rear Toe Link Integrity",
       "url": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension/",
-      "summary": "This engineering recall targets the structural rear toe links on luxury SUVs to ensure joint rigidity and prevent suspension geometry failure. Dealerships are conducting rigorous non-destructive evaluations to verify the load-bearing integrity of these critical chassis hardpoints.",
+      "summary": "A targeted recall has been launched for 2027 Range Rover and Range Rover Sport models to inspect critical rear toe links. Ensuring the structural integrity of these hardpoint-linked components is vital for maintaining proper wheel alignment, suspension geometry, and predictable vehicle crash performance.",
       "image_url": "https://cdn.motor1.com/images/mgl/koK31B/s3/range-rover-sv-pearl-luster.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Porsche Confirms Electric 718 Boxster GTS Architecture and Chassis Layout",
-      "url": "https://www.caranddriver.com/news/a74818652/2028-porsche-718-boxster-gts-electric-confirmed/",
-      "summary": "Porsche's upcoming dedicated electric sports car platform integrates a mid-mounted battery pack layout to mimic traditional mid-engine mass distribution. The structural design focuses on torsional rigidity and optimized weight distribution across the lightweight monocoque chassis.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d93f08d-1aa2-4d77-b130-349f534638c4.png",
+      "title": "Next-Generation Hyundai Creta Electric Spied Undergoing Structural Prototype Testing",
+      "url": "https://www.rushlane.com/next-gen-hyundai-creta-electric-spied-for-the-first-time-details-12564189.html",
+      "summary": "The upcoming battery-electric Hyundai Creta has been spied testing in South Korea, showcasing its new dedicated EV architecture. Structural packaging updates include underbody battery integration to optimize the center of gravity and enhance torsional rigidity across the monocoque platform.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/next-gen-hyundai-creta-electric-cover.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "NHTSA Expands Structural Investigation on Vehicle Closure Systems and Handle Mechanisms",
+      "title": "Tata Curvv i-CNG Spotted Testing Alternative Powertrain Packaging and Chassis Reinforcements",
+      "url": "https://www.rushlane.com/upcoming-tata-curvv-i-cng-spied-before-2027-launch-details-12564214.html",
+      "summary": "Spy shots of the upcoming Tata Curvv i-CNG reveal emission testing equipment and crucial underbody modifications. Integrating compressed natural gas tanks requires specialized chassis reinforcement and subframe adjustments to maintain safe crash load paths and rear-end structural integrity.",
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-tata-curvv-i-cng-spied-testing-before-2027-launch.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "NHTSA Expands Structural Safety Investigation into Tesla Electronic Door Latch and Handle Mechanisms",
       "url": "https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/",
-      "summary": "Federal regulators have expanded safety evaluations covering millions of vehicle body closure systems and flush door mechanisms. The investigation focuses on structural reliability and passenger egress capabilities following potential crash deformation or electrical power loss.",
+      "summary": "Federal regulators have expanded their active investigation into Tesla door latches, now covering nearly 3.7 million vehicles. Ensuring robust structural and electronic latch integrity is vital for maintaining occupant egress capability and passenger cabin safety following severe side-impact collisions.",
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/7894774d-e22b-42d0-a83d-a6ee1c134366.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Stellantis Platform Strategy: Alfa Romeo and Maserati Divergent Structural Architectures",
-      "url": "https://www.caranddriver.com/news/a74784325/alfa-romeo-maserati-future-details/",
-      "summary": "Stellantis is realigning its premium brand strategy by deploying distinct modular platforms optimized for multi-energy powertrains. These underlying body architectures emphasize lightweight metallic mixes and high-strength crash structures to meet stringent crashworthiness standards.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/01-bottegafuoriserie-690a5ba08e9ef.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Ford Issues Extended Carbon Monoxide Body Sealing and Cabin Integrity Recall",
-      "url": "https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/",
-      "summary": "Engineering investigations reveal potential cabin intrusion paths stemming from rear body sealing and exhaust gas management defects. Structural mitigations require improved NVH barrier sealing and enhanced pressure equalization vents to isolate the passenger cell from exhaust flows.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2023-bronco-sport-heritage-edition-robin-s-egg-blue-01-1675973354.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Toyota Gazoo Racing Develops Lightweight WRC Rally Spaceframe for GR Celica",
-      "url": "https://www.caranddriver.com/news/a74813152/toyota-gr-celica-rally1-debut/",
-      "summary": "The new Toyota GR Celica rally car features a reinforced tubular safety cage integrated into a bespoke motorsport chassis structure. Designed for extreme World Rally Championship abuse, the chassis leverages advanced roll-cage triangulation and high-energy-absorbing composite body panels.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/e5b9755e-1505-4538-a632-fdc28298c0d7.jpg",
+      "title": "Ford Reaffirms Commitment to Proprietary Platform Architecture Amid Global Technical Partnerships",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
+      "summary": "Ford has confirmed its strategy to continue developing proprietary vehicle platforms rather than entirely relying on external joint ventures. This commitment ensures engineering control over monocoque layout rigidity, crash-test deformation zones, and scalable lightweight material applications.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/ford_bronco_render_0.jpg",
       "category": "Structural Engineering"
     }
   ]
