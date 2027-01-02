@@ -1,45 +1,45 @@
 {
   "biw_news": [
     {
-      "title": "Hyundai Recalls Vehicles Due to Material Irregularities and Casting Defects in Rear Lower Control Arms",
+      "title": "Structural Safety Evaluation: 61 Vehicles Awarded IIHS Top Safety Pick+ for 2026",
+      "url": "https://www.caranddriver.com/news/a74823473/iihs-top-safety-pick-cars-2026/",
+      "summary": "This evaluation highlights structural crashworthiness, occupant protection, and roof crush resistance across various modern vehicle platforms. The awarded models successfully demonstrate advanced body deformation management and high-strength energy-absorbing load paths under rigorous IIHS testing standards.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/06cef6da-e02f-498b-87be-4a884583a74c.png",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Chassis Component Integrity: Hyundai Recalls Vehicles Over Casting Irregularities in Suspension Arms",
       "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
-      "summary": "Hyundai has issued a critical suspension recall affecting models like the Palisade and Genesis GV60 after discovering material irregularities and structural flaws in cast rear lower control arms. Such component defects can severely compromise suspension load paths, fatigue life, and overall vehicle handling dynamics under high loads.",
+      "summary": "A critical material flaw identified in rear lower control arm castings has prompted a major recall across multiple vehicle models. The metallurgical irregularities compromise structural fatigue life and threaten chassis hardpoint integrity under dynamic loading.",
       "image_url": "https://cdn.motor1.com/images/mgl/koGZOB/s3/best-new-evs-2026-hyundai-ioniq-6-n.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Land Rover Initiates Structural Recall for Luxury SUVs Targeting Rear Toe Link Integrity",
-      "url": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension/",
-      "summary": "A targeted recall has been launched for 2027 Range Rover and Range Rover Sport models to inspect critical rear toe links. Ensuring the structural integrity of these hardpoint-linked components is vital for maintaining proper wheel alignment, suspension geometry, and predictable vehicle crash performance.",
-      "image_url": "https://cdn.motor1.com/images/mgl/koK31B/s3/range-rover-sv-pearl-luster.jpg",
+      "title": "Lightweight Composite Architecture: Encor S1 Integrates Carbon Fibre Body Construction",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/encor-s1-driven-lotus-esprit-restomod-blends-late-v8-sharp-early-design",
+      "summary": "The Encor S1 restomod showcases advanced lightweight design by pairing a classic high-performance chassis with an extensive carbonfibre body. This material substitution significantly optimizes the power-to-weight ratio while maintaining torsional rigidity across the spaceframe.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/encro-v8-esprit-review-2026-237.jpg",
       "category": "Structural Engineering"
     },
     {
-      "title": "Next-Generation Hyundai Creta Electric Spied Undergoing Structural Prototype Testing",
-      "url": "https://www.rushlane.com/next-gen-hyundai-creta-electric-spied-for-the-first-time-details-12564189.html",
-      "summary": "The upcoming battery-electric Hyundai Creta has been spied testing in South Korea, showcasing its new dedicated EV architecture. Structural packaging updates include underbody battery integration to optimize the center of gravity and enhance torsional rigidity across the monocoque platform.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/next-gen-hyundai-creta-electric-cover.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Tata Curvv i-CNG Spotted Testing Alternative Powertrain Packaging and Chassis Reinforcements",
-      "url": "https://www.rushlane.com/upcoming-tata-curvv-i-cng-spied-before-2027-launch-details-12564214.html",
-      "summary": "Spy shots of the upcoming Tata Curvv i-CNG reveal emission testing equipment and crucial underbody modifications. Integrating compressed natural gas tanks requires specialized chassis reinforcement and subframe adjustments to maintain safe crash load paths and rear-end structural integrity.",
-      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-tata-curvv-i-cng-spied-testing-before-2027-launch.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "NHTSA Expands Structural Safety Investigation into Tesla Electronic Door Latch and Handle Mechanisms",
-      "url": "https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/",
-      "summary": "Federal regulators have expanded their active investigation into Tesla door latches, now covering nearly 3.7 million vehicles. Ensuring robust structural and electronic latch integrity is vital for maintaining occupant egress capability and passenger cabin safety following severe side-impact collisions.",
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/7894774d-e22b-42d0-a83d-a6ee1c134366.jpg",
-      "category": "Structural Engineering"
-    },
-    {
-      "title": "Ford Reaffirms Commitment to Proprietary Platform Architecture Amid Global Technical Partnerships",
+      "title": "Platform Strategy: Ford Commits to Proprietary Chassis Architectures Amid Industry Partnerships",
       "url": "https://www.autocar.co.uk/car-news/new-cars/ford-commits-its-own-platforms-amid-tie-ups-renault-and-geely",
-      "summary": "Ford has confirmed its strategy to continue developing proprietary vehicle platforms rather than entirely relying on external joint ventures. This commitment ensures engineering control over monocoque layout rigidity, crash-test deformation zones, and scalable lightweight material applications.",
+      "summary": "Ford has reinforced its commitment to developing dedicated in-house vehicle platforms rather than entirely relying on external joint ventures. This engineering strategy ensures direct control over structural layout, crash performance zones, and scalable multi-powertrain integration.",
       "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/ford_bronco_render_0.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Multi-Brand EV Platform Comparison: BMW iX3, Volvo EX60, and Mercedes GLC Structural Benchmarking",
+      "url": "https://www.autocar.co.uk/car-news/features/biggest-test-2026-bmw-ix3-vs-volvo-ex60-vs-mercedes-glc",
+      "summary": "A comprehensive engineering comparison of next-generation luxury electric vehicle platforms evaluating battery pack structural integration and floorpan rigidity. The analysis underscores how different OEM skateboard architectures handle torsional load paths and mass distribution.",
+      "image_url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/bmw_ix3_vs_merc_glc_ev_vs_volvo_ex60_group_test_lead.jpg",
+      "category": "Structural Engineering"
+    },
+    {
+      "title": "Historical Body Architecture: The Downsizing Engineering Gamble of the 1977 Chevrolet Caprice Classic",
+      "url": "https://www.caranddriver.com/reviews/a74734790/1977-chevrolet-caprice-classic-archive-test/",
+      "summary": "A retrospective look at GM's monumental shift in full-size body-on-frame architecture engineering during the late 1970s. This landmark redesign successfully reduced exterior footprint while maximizing interior cabin space through optimized structural packaging.",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/6a6a94d1-e909-417a-99a0-707ff9508687.jpg",
       "category": "Structural Engineering"
     }
   ]
